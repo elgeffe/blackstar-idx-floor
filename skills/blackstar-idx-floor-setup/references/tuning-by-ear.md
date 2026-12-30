@@ -16,8 +16,19 @@ A method for a player and an agent to tune one sound together. The player turns 
 
 1. Pick the guitar's pickup, volume and tone, and leave them alone until the end.
 2. Set the speaker or headphones to a normal playing level.
-3. Turn delay and modulation off. Keep reverb low.
+3. Preload modulation, delay and reverb (see below), then switch them off while tuning.
 4. Agree on a test line for this instrument and sound (see below), and use it for every step.
+
+## Preload the effects
+
+Give every new sound a modulation, a delay and a reverb that suit it, even if the player did not ask. The patch stores effects that are off, so the player can switch them on from the amp at any time.
+
+1. Set the type and parameters of all three with `"on": false`. Keep the mix and depth modest.
+2. Tell the player what each one is, its settings, and which to turn down if it is too much.
+3. Let the player try them one at a time, and leave them on or off as they like.
+4. Before saving, check which are on, because the patch stores that too.
+
+Example for slap bass: `{"mod": {"on": false, "type": "Chorus", "rate": 8, "depth": 30}, "delay": {"on": false, "type": "Digital Delay", "mix": 12, "feedback": 15, "ms": 375}, "reverb": {"on": false, "type": "Plate", "size": 25, "mix": 12, "tone": 35}}`
 
 ## How to turn each knob
 
