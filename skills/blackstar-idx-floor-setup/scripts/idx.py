@@ -5,6 +5,8 @@
   python idx.py copy FROM_SLOT TO_SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py rename SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py restore BACKUP_FILE SLOT --replacing "CURRENT NAME"
+  python idx.py sounds [INSTRUMENT/SOUND]   (the instrument library; no amp needed)
+  python idx.py apply INSTRUMENT/SOUND [--force]   (put a library sound on the live sound)
   python idx.py listen [SECONDS] [--save FILE.wav]   (record the amp while someone plays, and measure it)
   python idx.py analyze FILE.wav
 Add --discard-capture to save, copy or restore over a patch that uses a NAM capture. That cannot be undone.
@@ -14,6 +16,7 @@ import sys
 
 import amp
 import audio
+import library
 
 
 def options():
@@ -29,6 +32,8 @@ def main(a):
         return options()
     if a[0] == "analyze" and len(a) == 2:
         return audio.analyze(audio.read_wav(a[1]))
+    if a[0] == "sounds":
+        return library.sound(a[1]) if len(a) > 1 else library.sounds()
     with amp.Amp() as x:
         if a[0] == "info":
             return x.info()
@@ -58,6 +63,8 @@ def main(a):
                 return getattr(x, a[0])(*args, discard_capture=lose, **only)
             if a[0] == "rename" and len(args) == 3:
                 return x.rename(*args)
+        if a[0] == "apply" and len(a) > 1:
+            return library.apply(x, a[1], force="--force" in a)
         if a[0] == "set":
             return x.set(json.loads(a[1]), force="--force" in a)
     sys.exit(__doc__)

@@ -1,0 +1,21 @@
+{
+ "name": "Ibanez Artcore Expressionist AF95",
+ "make": "Ibanez",
+ "series": "Artcore Expressionist",
+ "model": "AF95",
+ "variant": null,
+ "years": null,
+ "kind": "guitar",
+ "body": "Full hollow, single cutaway, f-holes",
+ "strings": {"count": 6, "gauge": null, "type": null},
+ "tuning": "E standard",
+ "scale_mm": 628,
+ "pickups": "Two humbuckers (neck and bridge)",
+ "controls": "3-way pickup switch, volume and tone for each pickup",
+ "bank": ["warm-jazz", "bright-clean"],
+ "tips": [
+  "Boomy low end is common: start with bass around 40",
+  "If a note howls at playing volume, mute the strings and turn bass down"
+ ],
+ "source": "https://ibanez.fandom.com/wiki/AF95"
+}

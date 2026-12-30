@@ -1,0 +1,33 @@
+{
+ "sound": "Warm jazz",
+ "patch_name": "AF95 WARM TWIN",
+ "capture": {
+  "title": "Fender '65 Twin Reverb Reissue",
+  "creator": "Auto Guitar Rig",
+  "version": "2x12, WARM, SM57",
+  "model_id": 756221,
+  "url": "https://www.tone3000.com/tones/fender-65-twin-reverb-reissue-89797"
+ },
+ "instrument_settings": "Neck pickup, neck volume 8, neck tone 10",
+ "settings": {
+  "gain": 50, "volume": 75, "bass": 37, "middle": 66, "treble": 44, "isf": 50,
+  "resonance": 50, "presence": 50, "response": "6L6", "gate": true, "gate_level": 10,
+  "mod": {"on": false},
+  "delay": {"on": false},
+  "reverb": {"on": true, "type": "Spring", "decay": 23, "mix": 18, "tone": 18, "drip": 1}
+ },
+ "test_line": {
+  "bpm": 64,
+  "tab": [
+   "   1: SOFT strums       2: MEDIUM strums    3: one string at a time   4: HARD, let ring",
+   "   Em      Em           Gm7     Gm7         1 & 2 & 3 &               Em",
+   "e|--0-------0------|--3-------3------|-----------0-----|--0--------------|",
+   "B|--0-------0------|--3-------3------|---------0-------|--0--------------|",
+   "G|--0-------0------|--3-------3------|-------0---------|--0--------------|",
+   "D|--2-------2------|--3-------3------|-----0-----------|--2--------------|",
+   "A|--2-------2------|--5-------5------|---0-------------|--2--------------|",
+   "E|--0-------0------|--3-------3------|-0---------------|--0--------------|"
+  ]
+ },
+ "notes": "Tuned by ear. Loudness reference for this bank."
+}

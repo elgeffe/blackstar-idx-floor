@@ -94,3 +94,4 @@ E|--0-------0------|--3-------3------|-0---------------|--0--------------|
 1. Take a five minute break, then play the riff once. Change only what bothers you straight away.
 2. If the player asks to start a recording, measure one take and compare it with an earlier take of the same riff.
 3. Show the start and end settings side by side, then offer to save.
+4. After saving, offer to add the sound to the [instrument library](../instruments/README.md).
