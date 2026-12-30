@@ -10,7 +10,7 @@
  },
  "instrument_settings": "Both pickups, both volumes 10, both tones 10",
  "settings": {
-  "gain": 45, "volume": 50, "bass": 37, "middle": 53, "treble": 55, "isf": 50,
+  "gain": 45, "volume": 59, "bass": 37, "middle": 53, "treble": 55, "isf": 50,
   "resonance": 50, "presence": 50, "response": "6L6", "gate": true, "gate_level": 10,
   "mod": {"on": false, "type": "Opto Tremolo", "speed": 35, "depth": 40, "width": 0},
   "delay": {"on": false, "type": "Tape Echo", "mix": 22, "feedback": 12, "age": 1, "ms": 130},
@@ -29,5 +29,5 @@
    "E|--------------|-0-------0----|-------------------|--------------|"
   ]
  },
- "notes": "Tuned by ear. Volume not yet matched to warm-jazz. Turn the guitar's volume down to clean it up."
+ "notes": "Tuned by ear. Volume matched by ear to warm-jazz. Turn the guitar's volume down to clean it up."
 }
