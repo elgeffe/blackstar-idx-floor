@@ -12,8 +12,8 @@
  "settings": {
   "gain": 50, "volume": 75, "bass": 37, "middle": 66, "treble": 44, "isf": 50,
   "resonance": 50, "presence": 50, "response": "6L6", "gate": true, "gate_level": 10,
-  "mod": {"on": false},
-  "delay": {"on": false},
+  "mod": {"on": false, "type": "Chorus", "rate": 5, "depth": 15, "wide": false},
+  "delay": {"on": false, "type": "Analog Delay", "mix": 14, "feedback": 20, "tone": 35, "ms": 380},
   "reverb": {"on": true, "type": "Spring", "decay": 23, "mix": 18, "tone": 18, "drip": 1}
  },
  "test_line": {
