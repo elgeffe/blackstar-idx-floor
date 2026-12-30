@@ -1,0 +1,28 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+        python: ["3.9", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v tests
+      - name: MCP launcher starts the way Claude starts it
+        shell: bash
+        run: |
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/n" cross-spawn@7
+          NODE_PATH="$RUNNER_TEMP/n/node_modules" node tests/launcher.js
+      - name: Virtual unit through the Linux kernel driver
+        if: runner.os == 'Linux'
+        run: |
+          sudo modprobe uhid || { sudo apt-get update -q && sudo apt-get install -yq "linux-modules-extra-$(uname -r)" && sudo modprobe uhid; }
+          sudo "$(which python)" tests/linux_virtual_unit.py

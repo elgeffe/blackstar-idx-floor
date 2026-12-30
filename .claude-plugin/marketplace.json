@@ -1,0 +1,14 @@
+{
+  "name": "blackstar-idx-floor",
+  "description": "Blackstar ID:X Floor control for Claude",
+  "owner": {
+    "name": "elgeffe"
+  },
+  "plugins": [
+    {
+      "name": "blackstar-idx-floor-setup",
+      "source": "./",
+      "description": "Control a Blackstar ID:X Floor over USB from Claude, plus a reference skill for the ID:X Floor One and Artist FR Special."
+    }
+  ]
+}
