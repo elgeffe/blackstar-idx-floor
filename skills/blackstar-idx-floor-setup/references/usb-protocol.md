@@ -43,7 +43,7 @@ On/off knobs (Wide, Pong) sometimes hold leftover values above 1; these are show
 ## NAM captures
 
 With voice 127, stored ids 50-59 hold a capture reference instead of cab settings: `01 00`, then the TONE3000 model ID (32-bit, low byte first), then zeros.
-After loading such a patch the live state shows the same bytes. Straight after Architect sends a capture, the live bytes still hold old cab settings.
+After loading such a patch the live state shows the same bytes. Straight after Architect sends a capture, the live bytes do not change: they still hold old cab settings, or the ID of the last capture patch that was loaded.
 
 When storing (`02 13`) with voice 127, the unit **ignores** ids 50-59. It writes the ID of the last model sent over USB since power-on, or all zeros if there was none. Loading a patch does not change that.
 

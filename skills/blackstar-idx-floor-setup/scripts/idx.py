@@ -1,7 +1,7 @@
 """Command line for the ID:X Floor.
   python idx.py info | patches | captures | show SLOT | load SLOT | backup | options
   python idx.py set '{"gain": 40, "reverb": {"on": true, "type": "Plate", "mix": 20}}' [--force]
-  python idx.py save SLOT "NEW NAME" --replacing "CURRENT NAME"
+  python idx.py save SLOT "NEW NAME" --replacing "CURRENT NAME" [--capture MODEL_ID]
   python idx.py copy FROM_SLOT TO_SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py rename SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py restore BACKUP_FILE SLOT --replacing "CURRENT NAME"
@@ -48,10 +48,14 @@ def main(a):
             return x.backup()
         lose = "--discard-capture" in a
         a = [v for v in a if v != "--discard-capture"]
+        only = {}
+        if a[0] == "save" and "--capture" in a[:-1]:
+            i = a.index("--capture")
+            only, a = {"capture": a[i + 1]}, a[:i] + a[i + 2:]
         if len(a) > 3 and a[-2] == "--replacing":
             args = a[1:-2] + a[-1:]
             if a[0] in ("save", "copy", "restore") and len(args) == {"save": 3, "copy": 4, "restore": 3}[a[0]]:
-                return getattr(x, a[0])(*args, discard_capture=lose)
+                return getattr(x, a[0])(*args, discard_capture=lose, **only)
             if a[0] == "rename" and len(args) == 3:
                 return x.rename(*args)
         if a[0] == "set":

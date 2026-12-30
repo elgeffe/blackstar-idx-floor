@@ -33,6 +33,9 @@ def _write_schema(names, can_discard=True):
     kinds = {"slot": slot, "source": slot, "name": {"type": "string", "maxLength": 21}, "replacing": text, "path": text}
     props = {n: kinds[n] for n in names}
     if can_discard:
+        if "source" not in names and "path" not in names:
+            props["capture"] = {"type": "integer", "description": "TONE3000 model ID that must end up in the patch. Use it when a new "
+                                                                  "capture was loaded in Architect while a capture patch was selected."}
         props["discard_capture"] = {"type": "boolean", "description": "Allow overwriting a patch that uses a NAM capture. Cannot be "
                                                                       "undone: ask the user first."}
     return {"type": "object", "properties": props, "required": names}
@@ -49,7 +52,8 @@ TOOLS = {
                   {"type": "object", "properties": {"settings": _settings_schema(), "force": {"type": "boolean"}}, "required": ["settings"]},
                   lambda x, a: x.set(a["settings"], a.get("force", False))),
     "save_patch": ("Store the live sound in a slot, overwriting it. " + RULES, _write_schema(["slot", "name", "replacing"]),
-                   lambda x, a: x.save(a["slot"], a["name"], a["replacing"], a.get("discard_capture", False))),
+                   lambda x, a: x.save(a["slot"], a["name"], a["replacing"], a.get("discard_capture", False),
+                                       capture=a.get("capture"))),
     "copy_patch": ("Copy a stored patch over another slot. " + RULES, _write_schema(["source", "slot", "name", "replacing"]),
                    lambda x, a: x.copy(a["source"], a["slot"], a["name"], a["replacing"], a.get("discard_capture", False))),
     "restore_patch": ("Overwrite a slot with its copy from a backup file. " + RULES, _write_schema(["path", "slot", "replacing"]),
@@ -73,7 +77,7 @@ def handle(m):
     if m["method"] == "initialize":
         asked = m["params"].get("protocolVersion")
         return {"protocolVersion": asked if asked in VERSIONS else VERSIONS[-1], "capabilities": {"tools": {}},
-                "serverInfo": {"name": "idx-floor", "version": "0.5.3"}}
+                "serverInfo": {"name": "idx-floor", "version": "0.5.4"}}
     if m["method"] == "tools/list":
         return {"tools": [{"name": n, "description": d, "inputSchema": s} for n, (d, s, _) in TOOLS.items()]}
     if m["method"] == "tools/call":

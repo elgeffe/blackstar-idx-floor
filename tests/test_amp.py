@@ -111,6 +111,13 @@ class AmpTest(unittest.TestCase):
             self.assertEqual(self.amp.copy(8, 7, "NEW", "OLD", folder=tmp)["capture_id"], 379740)
             self.dev.sent, self.dev.v[50:] = 748130, [1, 0, 25, 2, 1, 0, 0, 0, 100, 100]  # fresh from Architect
             self.assertEqual(self.amp.save(6, "FRESH", "OLD", folder=tmp)["capture_id"], 748130)
+            slots[6], self.dev.v[50:] = ["OLD", [9] * 60], nam[50:]  # new capture sent while a capture patch was loaded
+            with self.assertRaisesRegex(RuntimeError, "with capture 748130"):
+                self.amp.save(6, "STALE", "OLD", folder=tmp)
+            with self.assertRaisesRegex(RuntimeError, "put back"):
+                self.amp.save(6, "WRONG", "OLD", folder=tmp, capture=379740)
+            self.assertEqual(slots[6], ["OLD", [9] * 60])
+            self.assertEqual(self.amp.save(6, "RIGHT", "OLD", folder=tmp, capture="748130")["capture_id"], 748130)
             for write in (lambda: self.amp.copy(5, 8, "NEW", "NAM", folder=tmp),  # would lose the capture
                           lambda: self.amp.save(8, "NEW", "NAM", discard_capture=True, folder=tmp)):
                 with self.assertRaises(ValueError):

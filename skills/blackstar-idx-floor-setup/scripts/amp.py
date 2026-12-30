@@ -191,10 +191,11 @@ class Amp:
         out = {"firmware": fw, "live": decode(v, stored=False)}
         if v[0] == CAPTURE:
             out["live"]["capture_id"] = self._live_capture(v) or "not one saved in a patch"
+            out["live"]["capture_note"] = "capture_id is from the last patch loaded; it does not change when Architect sends a new capture"
         return out
 
     def _live_capture(self, live):
-        """ID of the live capture if it came from a stored patch. Otherwise those bytes hold old cab settings."""
+        """ID of the last capture patch loaded, if any. The amp does not update it when Architect sends a new capture."""
         i = capture_id(live)
         return i if i and i in self.captures() else None
 
@@ -348,6 +349,7 @@ class Amp:
             undone = self._write(slot, old_name, old) == (old_name, old)
             why = (f"the amp attached {f'capture {got_id}' if got_id else 'no capture'} instead of {want or 'the live one'}. It only "
                    "attaches the last capture Architect sent since power-on, so load the capture in Architect, then save"
+                   + (f". If {got_id} is the model ID of the capture just loaded in Architect, save again with capture {got_id}" if got_id else "")
                    if uses else "the patch did not read back correctly")
             raise RuntimeError(f"{why}. " + ("The old patch was put back." if undone else f"The old patch is in {backup}"))
         out = {"verified": True, "slot": slot, "name": name, "replaced": old_name, "old_patch_backup": backup}
@@ -355,11 +357,14 @@ class Amp:
             out["capture_id"] = got_id
         return out
 
-    def save(self, slot, name, replacing, discard_capture=False, folder=None):
-        """Store the live sound, cab settings included."""
+    def save(self, slot, name, replacing, discard_capture=False, folder=None, capture=None):
+        """Store the live sound, cab settings included. `capture` is the TONE3000 model ID that must end up in the slot."""
+        capture = None if capture is None else _num(capture, 1, 2 ** 32 - 1, "capture")
         live = self.live()
+        if capture and live[0] != CAPTURE:
+            raise ValueError("the live sound does not use a NAM capture")
         if live[0] == CAPTURE:
-            return self._store(slot, name, live[:50] + [0] * 10, replacing, discard_capture, folder, self._live_capture(live))
+            return self._store(slot, name, live[:50] + [0] * 10, replacing, discard_capture, folder, capture or self._live_capture(live))
         if live[0] >= len(VOICES):
             raise ValueError(f"unknown voice {live[0]}; not saving")
         return self._store(slot, name, live[:55] + [0] * 5, replacing, discard_capture, folder)
