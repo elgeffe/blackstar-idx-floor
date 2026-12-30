@@ -17,13 +17,13 @@ Header is `<opcode> <id> <x> <count>`, then values. Bytes past the count are lef
 
 Slot is 1-99. The name in the state reply is whichever name was read last, not always the current patch.
 The two store commands act at once and separately, and overwrite without asking. They do not change the live sound.
-In the live state, ids 50-54 follow the global CabRig when Global mode is on, and ids 55-59 read `0 0 0 100 100` where stored patches hold zeros. Meaning unknown; possibly related to NAM captures.
+In the live state, ids 50-54 follow the global CabRig when Global mode is on, and ids 55-59 read `0 0 0 100 100` where stored patches hold zeros. Meaning unknown.
 
 ## Value ids (same in live state and patches; 0-100 unless noted)
 
 | id | Setting | id | Setting |
 |---|---|---|---|
-| 0 | Voice 0-17 | 12, 13 | Pre FX on, type |
+| 0 | Voice 0-17; 127 is probably a NAM capture | 12, 13 | Pre FX on, type |
 | 1 | Gain | 14-19 | Pre FX params 1-6 |
 | 2 | Volume | 20, 21 | Mod on, type |
 | 3, 4, 5 | Bass, Middle, Treble | 22-27 | Mod params |

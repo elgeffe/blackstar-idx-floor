@@ -27,6 +27,7 @@ REV = {"Hall": "size mix tone wide", "Plate": "size mix tone wide", "Spring": "d
 BLOCKS = {"pre": (12, PRE), "mod": (20, MOD), "delay": (28, DLY), "reverb": (36, REV)}
 CABS = ["DI", "HT 40 1x12", "St. James 1x12", "Artisan 30 2x12", "St. James 2x12", "Artisan 4x12A", "Series One Pro 4x12"]
 CABS_BY_FAMILY = {"amp": CABS, "acoustic": ["DI", "DI + Room"], "bass": ["DI", "Bass 2x10", "Bass 4x10"]}
+CAPTURE = 127  # seen with every tone control at 50; most likely a TONE3000/NAM capture
 MICS = ["In The Room", "Dynamic 57", "Condenser 67", "Ribbon 121"]
 AMP = {"gain": 1, "volume": 2, "bass": 3, "middle": 4, "treble": 5, "isf": 6, "gate_level": 8,
        "resonance": 10, "presence": 11}
@@ -78,7 +79,7 @@ def _name(options, i):
 def decode(v):
     """60 raw values -> readable settings."""
     voice = v[0]
-    out = {"voice": _name(VOICES, voice), **{k: v[i] for k, i in AMP.items()}, "gate": bool(v[7]),
+    out = {"voice": "NAM capture (probable)" if voice == CAPTURE else _name(VOICES, voice), **{k: v[i] for k, i in AMP.items()}, "gate": bool(v[7]),
            "response": _name(_responses(voice), v[9])}
     for b, (base, types) in BLOCKS.items():
         t = _name(types, v[base + 1])

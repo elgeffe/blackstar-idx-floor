@@ -40,7 +40,7 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 6. Take a full `backup` before the first save of a session.
 
 If CabRig is in Global mode, the live cab settings differ from the ones stored in the patch. That is expected.
-Not controllable here: Master, firmware, CabRig Global/Patch mode, tuner, choosing or saving NAM captures. A voice shown as `unknown` may be a capture. Protocol details: `references/usb-protocol.md`.
+Not controllable here: Master, firmware, CabRig Global/Patch mode, tuner, choosing or saving NAM captures. Voice `NAM capture (probable)` means one seems to be loaded: warn the user before loading a patch or changing voice, because an unsaved capture could be lost. Protocol details: `references/usb-protocol.md`.
 
 ---
 

@@ -68,9 +68,12 @@ class AmpTest(unittest.TestCase):
             self.assertEqual(self.dev.slots[7], ["OLD", [9] * 60])
 
     def test_refuses_to_save_possible_capture(self):
-        self.dev.v[55] = 1
-        with self.assertRaises(ValueError):
-            self.amp.save(7, "NEW", "OLD")
+        for i, value in ((0, amp.CAPTURE), (55, 1)):
+            self.dev.v = [0] * 58 + [100, 100]
+            self.dev.v[i] = value
+            with self.assertRaises(ValueError):
+                self.amp.save(7, "NEW", "OLD")
+        self.assertEqual(amp.decode([amp.CAPTURE] + [0] * 59)["voice"], "NAM capture (probable)")
         self.assertEqual(self.dev.slots[7][0], "OLD")
 
 
