@@ -42,6 +42,8 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 7. Writing to the slot that is currently loaded makes the amp reload it. The tool puts unsaved live changes back and says so in `live_sound`. If it returns a `warning` instead (NAM captures), tell the user what was lost.
 8. To put a default patch back, use `restore` with `patches/default-fw1.2.2.json` (all 99 patches from a Floor One on firmware 1.2.2, apparently factory). It does not include global settings.
 
+**Preload effects in every new sound:** set a modulation, a delay and a reverb that suit the sound, not whatever the last patch left behind. Leave modulation and delay off, and reverb off too unless it is part of the sound, so the player can switch each one on from the amp and try it. Do this before saving, and tell the player what is loaded.
+
 **Tuning together:** when the player wants to adjust the knobs themselves, is unsure what they hear, or is building a sound from scratch, follow `references/tuning-by-ear.md` one step at a time. It also covers making a repeatable test line for each instrument and sound.
 
 **Instrument library:** `instruments/` holds tuned sounds per instrument, one file each. Check it (`list_sounds`, or `python idx.py sounds`) before building a sound from scratch. To use one:

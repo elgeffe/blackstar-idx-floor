@@ -16,7 +16,7 @@ A method for a player and an agent to tune one sound together. The player turns 
 
 1. Pick the guitar's pickup, volume and tone, and leave them alone until the end.
 2. Set the speaker or headphones to a normal playing level.
-3. Turn delay and modulation off. Keep reverb low.
+3. Preload a modulation, a delay and a reverb that suit the sound. Turn delay and modulation off while tuning, and keep reverb low or off.
 4. Agree on a test line for this instrument and sound (see below), and use it for every step.
 
 ## How to turn each knob
@@ -93,5 +93,6 @@ E|--0-------0------|--3-------3------|-0---------------|--0--------------|
 
 1. Take a five minute break, then play the riff once. Change only what bothers you straight away.
 2. If the player asks to start a recording, measure one take and compare it with an earlier take of the same riff.
-3. Show the start and end settings side by side, then offer to save.
+3. Offer to try the preloaded effects, one at a time, and keep or change each one. Leave them off unless the player wants them on.
+4. Show the start and end settings side by side, then offer to save.
 4. After saving, offer to add the sound to the [instrument library](../instruments/README.md).
