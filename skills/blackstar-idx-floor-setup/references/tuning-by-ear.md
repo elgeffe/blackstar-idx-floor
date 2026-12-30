@@ -17,7 +17,7 @@ A method for a player and an agent to tune one sound together. The player turns 
 1. Pick the guitar's pickup, volume and tone, and leave them alone until the end.
 2. Set the speaker or headphones to a normal playing level.
 3. Turn delay and modulation off. Keep reverb low.
-4. Use the same riff for every step (below).
+4. Agree on a test line for this instrument and sound (see below), and use it for every step.
 
 ## How to turn each knob
 
@@ -29,6 +29,8 @@ A method for a player and an agent to tune one sound together. The player turns 
 The sound may not change until the knob passes the stored setting. Keep turning.
 
 ## The steps
+
+Em, Gm7 and the low E below come from the example line. Use the matching part of the player's own line.
 
 | # | Knob | Play | Too low | Too high | Stop when |
 |---|---|---|---|---|---|
@@ -45,7 +47,36 @@ Volume comes last because louder nearly always sounds better, which hides what t
 
 Hollow-body guitars: expect lower bass settings, and check for howling at playing volume. If a note howls, mute the strings and turn Bass down.
 
-## Test riff: 64 BPM, 4 bars, 15 seconds
+## Make a test line together
+
+Each instrument and sound gets its own line, because a jazz box, a metal guitar and a bass show different problems. The agent drafts it and the player changes it until it is comfortable.
+
+1. Ask what instrument it is, what the sound is for, and which chords or riffs the player already knows.
+2. Draft about 15 seconds: 4 bars at 64 BPM, or 5 bars at 80 BPM.
+3. Include these four parts, in the style of the sound:
+   - **Soft:** a chord or phrase played gently
+   - **Medium:** a different chord, or higher up the neck
+   - **Single notes:** low to high, across the strings
+   - **Hard, then ring out:** one strong hit, left alone until the end
+4. Show it as a tab with bar labels and fingerings. Check that the frets match the chord names.
+5. Let the player change anything. If they stumble, make it easier: a line they can repeat beats a clever one.
+6. Once agreed, stop changing it. Takes with different lines cannot be compared.
+
+| Sound | Good things to include |
+|---|---|
+| Jazz or clean, hollow body | Chords left to ring, open low strings (boom, feedback) |
+| Funk or bright clean | Short muted strums, high chord stabs |
+| Blues or edge of breakup | The same phrase soft then hard, one held bend |
+| Metal or high gain | Palm-muted low string, fast stops (noise, tightness), a power chord |
+| Lead | A long held note high up, then a run down |
+| Bass | Lowest open string, an octave, one hard pluck or slap |
+| Acoustic | Fingerpicked pattern, then full strums |
+
+To match loudness across a bank, also play one shared line on every sound, because different lines give different loudness.
+
+Keep agreed lines in `idx-floor-backups/test-lines.md` in the player's home folder, with the instrument, pickup, guitar volume, tempo, tab and patch. Read that file at the start of a tuning session.
+
+## Example line: hollow-body guitar, warm jazz, 64 BPM, 4 bars, 15 seconds
 
 ```
    1: SOFT strums       2: MEDIUM strums    3: one string at a time   4: HARD, let ring
@@ -57,8 +88,6 @@ D|--2-------2------|--3-------3------|-----0-----------|--2--------------|
 A|--2-------2------|--5-------5------|---0-------------|--2--------------|
 E|--0-------0------|--3-------3------|-0---------------|--0--------------|
 ```
-
-Change it to suit the player, then keep it the same.
 
 ## Finishing
 
