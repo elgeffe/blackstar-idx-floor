@@ -4,5 +4,5 @@
 
 **Changing this code**
 - Standard library only, Python 3.9 or newer, on Windows, macOS and Linux.
-- Run `python -m unittest discover tests`. It never writes to a unit.
+- Run `python -m unittest discover tests`. It never writes to a unit or records.
 - Only send USB commands listed in [usb-protocol.md](skills/blackstar-idx-floor-setup/references/usb-protocol.md). Test stores on a slot the user agrees to, after a full backup.

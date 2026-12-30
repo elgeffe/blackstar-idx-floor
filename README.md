@@ -74,9 +74,12 @@ sudo udevadm control --reload
 - Changes voice, EQ, gate, effects, delay time and CabRig live, then reads back to confirm
 - Refuses invalid values, and gain or volume rises over 20 unless forced
 - Never overwrites a patch unless you name the one being replaced, and backs it up first
+- Listens to the amp over USB while you play, and measures loudness, tone balance, dynamics and clipping
 - Shows which patches use a TONE3000/NAM capture, and changes their tone live
 
 **Capture limits.** Architect is still needed to pick a capture and send it to the unit. The unit only attaches a capture to a patch if it was the last one sent since power-on, so capture patches cannot be freely copied or restored from a backup. The tool checks this and puts the old patch back if the wrong capture lands.
+
+**Listening.** `python idx.py listen` records only the amp's own USB input, never a microphone. It keeps no audio unless you add `--save FILE.wav`. Recording works on Windows with Blackstar's audio driver. On macOS and Linux, record the amp's four USB inputs to a 48 kHz WAV and run `python idx.py analyze FILE.wav`.
 
 It does not touch Master or firmware.
 

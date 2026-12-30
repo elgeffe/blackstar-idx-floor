@@ -5,12 +5,15 @@
   python idx.py copy FROM_SLOT TO_SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py rename SLOT "NEW NAME" --replacing "CURRENT NAME"
   python idx.py restore BACKUP_FILE SLOT --replacing "CURRENT NAME"
+  python idx.py listen [SECONDS] [--save FILE.wav]   (record the amp while someone plays, and measure it)
+  python idx.py analyze FILE.wav
 Add --discard-capture to save, copy or restore over a patch that uses a NAM capture. That cannot be undone.
 """
 import json
 import sys
 
 import amp
+import audio
 
 
 def options():
@@ -24,6 +27,8 @@ def main(a):
         sys.exit(__doc__)
     if a[0] == "options":
         return options()
+    if a[0] == "analyze" and len(a) == 2:
+        return audio.analyze(audio.read_wav(a[1]))
     with amp.Amp() as x:
         if a[0] == "info":
             return x.info()
@@ -36,6 +41,9 @@ def main(a):
             return {"name": n, **amp.decode(v)}
         if a[0] == "load":
             return x.load(a[1])
+        if a[0] == "listen":
+            save = a[a.index("--save") + 1] if "--save" in a[:-1] else None
+            return audio.listen(x, int(a[1]) if len(a) > 1 and a[1].isdigit() else 12, save=save)
         if a[0] == "backup":
             return x.backup()
         lose = "--discard-capture" in a

@@ -3,6 +3,7 @@ import json
 import sys
 
 import amp
+import audio
 import idx
 
 OBJ = {"type": "object", "properties": {}}
@@ -57,6 +58,10 @@ TOOLS = {
                      lambda x, a: x.rename(a["slot"], a["name"], a["replacing"])),
     "list_captures": ("List TONE3000/NAM capture IDs used by stored patches, and which slots use them.", OBJ, lambda x, a: x.captures()),
     "backup_patches": ("Save all 99 patches to a JSON file on this computer.", OBJ, lambda x, a: x.backup()),
+    "listen": ("Record the amp's own USB audio while the user plays, and measure loudness, tone balance, dynamics and noise. Tell the "
+               "user to play BEFORE calling: it waits up to 30 seconds for sound. Nothing is kept. Windows only.",
+               {"type": "object", "properties": {"seconds": {"type": "integer", "minimum": 3, "maximum": 20}}},
+               lambda x, a: audio.listen(x, min(a.get("seconds", 12), 20))),
     "list_options": ("List valid voices, effects, parameters, cabs and mics.", OBJ, None),
 }
 
@@ -68,7 +73,7 @@ def handle(m):
     if m["method"] == "initialize":
         asked = m["params"].get("protocolVersion")
         return {"protocolVersion": asked if asked in VERSIONS else VERSIONS[-1], "capabilities": {"tools": {}},
-                "serverInfo": {"name": "idx-floor", "version": "0.4.2"}}
+                "serverInfo": {"name": "idx-floor", "version": "0.5.0"}}
     if m["method"] == "tools/list":
         return {"tools": [{"name": n, "description": d, "inputSchema": s} for n, (d, s, _) in TOOLS.items()]}
     if m["method"] == "tools/call":

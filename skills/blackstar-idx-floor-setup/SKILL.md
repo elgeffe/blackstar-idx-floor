@@ -17,7 +17,7 @@ You (any AI agent with these tools or a shell) can read and change a connected I
 Needs Python 3 (use `python3` on macOS and Linux). Tested on an ID:X Floor with firmware 1.2.2 on Windows; see the README for macOS and Linux status.
 If Linux reports no permission, the user needs the udev rule from the README.
 
-Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `copy_patch`, `rename_patch`, `restore_patch`, `list_captures`, `backup_patches`, `list_options`). Otherwise run the same thing from this skill's `scripts/` folder:
+Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `copy_patch`, `rename_patch`, `restore_patch`, `list_captures`, `backup_patches`, `list_options`, `listen`). Otherwise run the same thing from this skill's `scripts/` folder:
 
 ```
 python idx.py info                 # live sound
@@ -26,13 +26,14 @@ python idx.py show 4               # read a stored patch without switching
 python idx.py load 4               # switch patch (slot = (bank-1)*3 + channel)
 python idx.py options              # valid voices, effects, parameters, cabs
 python idx.py backup               # save all 99 patches to a file
+python idx.py listen 12            # measure the amp while the user plays (Windows)
 python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate","mix":20}}'
 ```
 
 **Working method for tone requests**
 1. Read the live state first, and tell the user if loading a patch would discard unsaved edits.
 2. Change a few things at a time. Send only the settings that change. Values are 0-100.
-3. Check `verified` is true in the reply, then ask how it sounds. You cannot hear the amp.
+3. Check `verified` is true in the reply, then ask how it sounds. You can measure the amp with `listen`, but the user judges the tone.
 4. Gain or volume rises over 20 are refused. Only use force after the user confirms their speaker or headphone level is safe.
 5. `set` changes are live only until saved. Save only when the user asks, and only to a slot they agreed to: tell them the name of the patch it will replace first.
    `python idx.py save 84 "NEW NAME" --replacing "AC SIM STUDIO"` stores the live sound. The old patch is backed up to `idx-floor-backups` in the user's home folder.
@@ -40,6 +41,15 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 6. Take a full `backup` before the first save of a session.
 7. Writing to the slot that is currently loaded makes the amp reload it. The tool puts unsaved live changes back and says so in `live_sound`. If it returns a `warning` instead (NAM captures), tell the user what was lost.
 8. To put a default patch back, use `restore` with `patches/default-fw1.2.2.json` (all 99 patches from a Floor One on firmware 1.2.2, apparently factory). It does not include global settings.
+
+**Listening** (`listen`, or `analyze FILE.wav` for a recording made elsewhere)
+- Tell the user to play first, then call it. It records only the amp's USB input and keeps nothing unless given `--save`. It does not switch patches.
+- `loudness_over_dry_db` is how loud the patch is compared with the guitar signal. Use it to compare patches, but only when `dry_guitar_lufs` is within a few dB: distortion makes quiet playing look louder.
+- `dynamics_kept`: near 1 means picking strength comes through, near 0 means heavily compressed or distorted. It is missing if the playing did not vary enough.
+- `tone_db` is the balance of the finished sound, `tone_change_db` what the patch did to the guitar. Both depend on what was played, so use the same riff to compare.
+- `quietest_dbfs` is noise only if the user stopped playing for a moment.
+- If there is a `note` or `warning`, ask for another take instead of drawing conclusions.
+- To even out two patches, change `volume` in small steps and measure again. How many dB one step gives is not known.
 
 If CabRig is in Global mode, the live cab settings differ from the ones stored in the patch, and changing the cab changes it for every patch. `set` warns when that happens and returns the previous values: tell the user, and offer to set them back.
 
