@@ -8,7 +8,7 @@
  "made_in": "Indonesia",
  "kind": "guitar",
  "body": "Full hollow, single cutaway, f-holes, laminated spruce top, linden back and sides",
- "strings": {"count": 6, "gauge": null, "type": null},
+ "strings": {"count": 6, "set": "Thomastik-Infeld Jazz Swing", "type": "flatwound", "gauge": null},
  "tuning": "E standard",
  "neck": "Set-in, nyatoh/maple, Macassar ebony fingerboard, 20 frets",
  "scale_mm": 628,
