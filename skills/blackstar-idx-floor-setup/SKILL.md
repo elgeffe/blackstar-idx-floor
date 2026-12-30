@@ -70,7 +70,7 @@ If CabRig is in Global mode, the live cab settings differ from the ones stored i
 - The amp only attaches a capture to a patch if Architect sent it since power-on, and always the last one sent. `save` is meant for right after loading a capture in Architect. If the wrong capture or none is attached, it puts the old patch back and reports an error.
 - The live `capture_id` belongs to the last capture patch loaded, not to a capture Architect sent afterwards. If a save stops because of that, find the model ID it names in the TONE3000 page source, next to the version's name. If it is the version the user loaded, save again with `--capture ID`. Never pass an ID you have not confirmed.
 - So a stored capture patch cannot be copied, or restored from a backup, unless its capture was the last one sent. Overwriting one is refused without `--discard-capture`: ask first, it cannot be undone.
-- To change a stored capture patch for good: load it, `set` the changes, then ask the user to save with Manual + Shift. Check the result, because this has not been tested.
+- To change a stored capture patch for good: load it, `set` the changes, then ask the user to save with Manual + Shift. This keeps the capture (tested on *firmware 1.2.2*). Check the result, because the save is lost if the patch reloads before the second press.
 - If the live capture is not saved in any patch, warn before loading another patch or changing voice.
 Not controllable here: Master, firmware, CabRig Global/Patch mode, tuner, downloading or sending NAM captures. Protocol details: `references/usb-protocol.md`.
 

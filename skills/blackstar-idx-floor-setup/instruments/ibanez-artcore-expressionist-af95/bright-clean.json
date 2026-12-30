@@ -12,9 +12,9 @@
  "settings": {
   "gain": 50, "volume": 53, "bass": 36, "middle": 59, "treble": 43, "isf": 50,
   "resonance": 50, "presence": 50, "response": "6L6", "gate": true, "gate_level": 10,
-  "mod": {"on": false},
-  "delay": {"on": false},
-  "reverb": {"on": true, "type": "Spring", "decay": 23, "mix": 18, "tone": 18, "drip": 1}
+  "mod": {"on": false, "type": "Chorus", "rate": 8, "depth": 50, "wide": false},
+  "delay": {"on": false, "type": "Digital Delay", "mix": 18, "feedback": 20, "pong": false, "ms": 350},
+  "reverb": {"on": true, "type": "Plate", "size": 30, "mix": 20, "tone": 35, "wide": false}
  },
  "test_line": {
   "bpm": 64,
@@ -29,5 +29,5 @@
    "E|--------------|-----------------|-0---------------|----------------|"
   ]
  },
- "notes": "Tuned by ear. Volume not yet confirmed as matched to warm-jazz."
+ "notes": "Tuned by ear. Volume matched by ear to warm-jazz."
 }

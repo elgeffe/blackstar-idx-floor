@@ -24,7 +24,7 @@ Use the instrument's full name for `name` and the folder. `name`, `make`, `model
 | `patch_name` | Name to save it under on the amp, up to 21 characters |
 | `capture` | TONE3000 capture: `title`, `creator`, `version`, `model_id`, `url`. Leave out for a built-in voice |
 | `instrument_settings` | Pickup, volume and tone on the instrument itself |
-| `settings` | Amp settings, in the shape `idx.py set` takes. With a built-in voice, include `voice` and `cabrig` |
+| `settings` | Amp settings, in the shape `idx.py set` takes. With a built-in voice, include `voice` and `cabrig`. Effects with `"on": false` are preloaded: off, but ready to switch on from the amp |
 | `test_line` | `bpm` and `tab`, played the same way every time the sound is tuned |
 | `notes` | Anything else |
 
