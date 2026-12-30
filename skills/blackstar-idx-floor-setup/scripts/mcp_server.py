@@ -73,7 +73,7 @@ def handle(m):
     if m["method"] == "initialize":
         asked = m["params"].get("protocolVersion")
         return {"protocolVersion": asked if asked in VERSIONS else VERSIONS[-1], "capabilities": {"tools": {}},
-                "serverInfo": {"name": "idx-floor", "version": "0.5.1"}}
+                "serverInfo": {"name": "idx-floor", "version": "0.5.2"}}
     if m["method"] == "tools/list":
         return {"tools": [{"name": n, "description": d, "inputSchema": s} for n, (d, s, _) in TOOLS.items()]}
     if m["method"] == "tools/call":

@@ -1,0 +1,67 @@
+# Tuning by Ear, Step by Step
+
+A method for a player and an agent to tune one sound together. The player turns the knobs and decides. The agent guides, reads the settings and keeps track. No experience needed.
+
+## Rules for the agent
+
+- One knob at a time. Give one step, then wait for the player to say they are done.
+- After each step, read the live settings (`get_state` or `python idx.py info`). Tell the player where the knob was and where it is now.
+- Note the settings at the start, so everything can be put back.
+- Do not change a knob the player is working on, and do not correct their choice. If a number looks unusual, say what to listen for.
+- "I can't tell" is a fine answer. Offer two extremes of the same knob, or keep the setting and move on.
+- Never record unless the player asks to start.
+- Save only when the player agrees, to a slot they agreed to.
+
+## Before starting
+
+1. Pick the guitar's pickup, volume and tone, and leave them alone until the end.
+2. Set the speaker or headphones to a normal playing level.
+3. Turn delay and modulation off. Keep reverb low.
+4. Use the same riff for every step (below).
+
+## How to turn each knob
+
+1. Play the part for that step over and over.
+2. Turn the knob all the way down and notice what disappears.
+3. Turn it up slowly until it is clearly too much.
+4. Go back until it stops bothering you. Stop there.
+
+The sound may not change until the knob passes the stored setting. Keep turning.
+
+## The steps
+
+| # | Knob | Play | Too low | Too high | Stop when |
+|---|---|---|---|---|---|
+| 1 | Gain | Em, soft then hard | Weak, lifeless | Fuzzy, chords blur | Hard strums have the amount of dirt you want |
+| 2 | Bass | Em, then the open low E | Thin, no weight | Boomy, low notes cover the rest | The low E is full but the chord stays clear |
+| 3 | Middle | Em, then Gm7 | Hollow, far away | Nasal, honky | The chord sounds full and close |
+| 4 | Treble | Single strings, low to high | Dull, muffled | Sharp, clicky | Every note is clear and none stings |
+| 5 | Bass again | Low E, then the whole riff | | | It still sounds right after the other changes |
+| 6 | Reverb mix (the agent can set it) | One Em, let it ring | Dry, stops dead | Washy, notes smear | You miss it when it is off, but do not notice it when it is on |
+| 7 | Noise gate (Shift + Gain) | A soft chord, let it fade | Hiss between notes | The fade is cut off | Notes die away naturally |
+| 8 | Volume | The riff, then another patch | Drops out | Jumps out | Both patches feel equally loud |
+
+Volume comes last because louder nearly always sounds better, which hides what the other knobs do.
+
+Hollow-body guitars: expect lower bass settings, and check for howling at playing volume. If a note howls, mute the strings and turn Bass down.
+
+## Test riff: 64 BPM, 4 bars, 15 seconds
+
+```
+   1: SOFT strums       2: MEDIUM strums    3: one string at a time   4: HARD, let ring
+   Em      Em           Gm7     Gm7         1 & 2 & 3 &               Em
+e|--0-------0------|--3-------3------|-----------0-----|--0--------------|
+B|--0-------0------|--3-------3------|---------0-------|--0--------------|
+G|--0-------0------|--3-------3------|-------0---------|--0--------------|
+D|--2-------2------|--3-------3------|-----0-----------|--2--------------|
+A|--2-------2------|--5-------5------|---0-------------|--2--------------|
+E|--0-------0------|--3-------3------|-0---------------|--0--------------|
+```
+
+Change it to suit the player, then keep it the same.
+
+## Finishing
+
+1. Take a five minute break, then play the riff once. Change only what bothers you straight away.
+2. If the player asks to start a recording, measure one take and compare it with an earlier take of the same riff.
+3. Show the start and end settings side by side, then offer to save.

@@ -42,6 +42,8 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 7. Writing to the slot that is currently loaded makes the amp reload it. The tool puts unsaved live changes back and says so in `live_sound`. If it returns a `warning` instead (NAM captures), tell the user what was lost.
 8. To put a default patch back, use `restore` with `patches/default-fw1.2.2.json` (all 99 patches from a Floor One on firmware 1.2.2, apparently factory). It does not include global settings.
 
+**Tuning together:** when the player wants to adjust the knobs themselves, is unsure what they hear, or is building a sound from scratch, follow `references/tuning-by-ear.md` one step at a time.
+
 **Listening** (`listen`, or `analyze FILE.wav` for a recording made elsewhere)
 - **Never start a recording unless the user asks you to start it.** One request covers one recording, not later takes. After changing a setting, say what to play and ask them to tell you when to start. Never leave a recording waiting in the background.
 - It records only the amp's USB input and keeps nothing unless given `--save`. It does not switch patches.
