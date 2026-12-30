@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "idx-floor": {
-      "command": "${CLAUDE_PLUGIN_ROOT}/skills/blackstar-idx-floor-setup/scripts/mcp_launcher.cmd",
+      "command": "${CLAUDE_PLUGIN_ROOT}/skills/blackstar-idx-floor-setup/scripts/mcp_launcher",
       "args": []
     }
   }

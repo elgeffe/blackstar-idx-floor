@@ -1,0 +1,3 @@
+#!/bin/sh
+# macOS and Linux. Windows picks mcp_launcher.cmd instead.
+exec python3 "$(dirname "$0")/mcp_server.py"
