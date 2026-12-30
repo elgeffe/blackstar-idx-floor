@@ -1,0 +1,5491 @@
+{
+ "device": "ID:X Floor",
+ "firmware": "1.2.2",
+ "patches": [
+  {
+   "slot": 1,
+   "name": "GLASSY CLEAN",
+   "raw": "00581d37233000000002403f0100323d313232320000072c3232323200021c32323232320101381e1a523232ad013e00030301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 88,
+    "volume": 29,
+    "bass": 55,
+    "middle": 35,
+    "treble": 48,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 50,
+     "tone": 61
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 7,
+     "depth": 44,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 28,
+     "feedback": 50,
+     "age": 50,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 56,
+     "mix": 30,
+     "tone": 26,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "name": "BLUES CRUNCH",
+   "raw": "02304d442e4057000000493d01040838273232320003072c3232323200011e0a00003232010213123242323278003e00020304000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 48,
+    "volume": 77,
+    "bass": 68,
+    "middle": 46,
+    "treble": 64,
+    "isf": 87,
+    "gate_level": 0,
+    "resonance": 73,
+    "presence": 61,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Blue Drive",
+     "gain": 8,
+     "level": 56,
+     "tone": 39
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 30,
+     "feedback": 10,
+     "pong": false,
+     "ms": 120
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 19,
+     "mix": 18,
+     "tone": 50,
+     "drip": 66
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "name": "ARENA LEAD",
+   "raw": "035a493c1d3e47010b02424901001f502d3232320003072c323232320101081f32013232010119024f423232c5013f02030006000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 90,
+    "volume": 73,
+    "bass": 60,
+    "middle": 29,
+    "treble": 62,
+    "isf": 71,
+    "gate_level": 11,
+    "resonance": 66,
+    "presence": 73,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 31,
+     "tone": 80
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 8,
+     "feedback": 31,
+     "pong": true,
+     "ms": 453
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 25,
+     "mix": 2,
+     "tone": 79,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "name": "BIG CHIME",
+   "raw": "014d3a363c4259000000535600000a2931323232000004323232323201035229320032320104201900423232aa014002070303000a01010000000000",
+   "settings": {
+    "voice": "Artisan 30",
+    "gain": 77,
+    "volume": 58,
+    "bass": 54,
+    "middle": 60,
+    "treble": 66,
+    "isf": 89,
+    "gate_level": 0,
+    "resonance": 83,
+    "presence": 86,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 10,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 4,
+     "depth": 50,
+     "wide": true
+    },
+    "delay": {
+     "on": true,
+     "type": "Multi-Tap Delay",
+     "mix": 82,
+     "feedback": 41,
+     "pong": false,
+     "ms": 426
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 32,
+     "mix": 25,
+     "tone": 0,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "name": "INDIE CRUNCH",
+   "raw": "02414e442d3d48010a002d2c010029482832323200000d0e1e32323200000d1c246432320000230a19423232a8013e00010001000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 65,
+    "volume": 78,
+    "bass": 68,
+    "middle": 45,
+    "treble": 61,
+    "isf": 72,
+    "gate_level": 10,
+    "resonance": 45,
+    "presence": 44,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 41,
+     "tone": 72
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 13,
+     "depth": 14,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 13,
+     "feedback": 28,
+     "tone": 100,
+     "ms": 424
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 35,
+     "mix": 10,
+     "tone": 25,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "name": "FUZZ STACK",
+   "raw": "022851242f454f0114012c4801082b303132323200050719480032320002100a160132320100230b194232322a013e00030006000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 40,
+    "volume": 81,
+    "bass": 36,
+    "middle": 47,
+    "treble": 69,
+    "isf": 79,
+    "gate_level": 20,
+    "resonance": 44,
+    "presence": 72,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Pie Fuzz",
+     "fuzz": 43,
+     "level": 48,
+     "tone": 49
+    },
+    "mod": {
+     "on": false,
+     "type": "Vibe",
+     "speed": 7,
+     "depth": 25,
+     "level": 72,
+     "mode": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 16,
+     "feedback": 10,
+     "age": 1,
+     "ms": 298
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 35,
+     "mix": 11,
+     "tone": 25,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "name": "AMBIENT ECHOES",
+   "raw": "00521a44515144000000372f010b0f2403040506010820230304050601043d2e0314050601042f500504050697023f01020301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 82,
+    "volume": 26,
+    "bass": 68,
+    "middle": 81,
+    "treble": 81,
+    "isf": 68,
+    "gate_level": 0,
+    "resonance": 55,
+    "presence": 47,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Compressor",
+     "sustain": 15
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 32,
+     "depth": 35,
+     "width": 3
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 61,
+     "feedback": 46,
+     "shimmer": 20,
+     "ms": 663
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 47,
+     "mix": 80,
+     "tone": 5,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "name": "TIGHT ROCK",
+   "raw": "042f3a523a3549012e002c26010200103b04050600010b55030405060001141f0304050601011e04310405065e014000020306000a01010000000000",
+   "settings": {
+    "voice": "Series One 100",
+    "gain": 47,
+    "volume": 58,
+    "bass": 82,
+    "middle": 58,
+    "treble": 53,
+    "isf": 73,
+    "gate_level": 46,
+    "resonance": 44,
+    "presence": 38,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 16,
+     "tone": 59
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 11,
+     "depth": 85,
+     "width": 3,
+     "range": 4
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 20,
+     "feedback": 31,
+     "pong": true,
+     "ms": 350
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 30,
+     "mix": 4,
+     "tone": 49,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "name": "MODERN METAL",
+   "raw": "054e4c250c36150155022d45000200171e040506000401020304050601011a290300050600003c08640405065e013f02030406000a01010000000000",
+   "settings": {
+    "voice": "St. James 100",
+    "gain": 78,
+    "volume": 76,
+    "bass": 37,
+    "middle": 12,
+    "treble": 54,
+    "isf": 21,
+    "gate_level": 85,
+    "resonance": 45,
+    "presence": 69,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 23,
+     "tone": 30
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 1
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 26,
+     "feedback": 41,
+     "pong": false,
+     "ms": 350
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 60,
+     "mix": 8,
+     "tone": 100,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "name": "HARMONIC TWIN",
+   "raw": "06393231274029000002314e000b00394032323201071b213600323200020a1e320032320102003300413232dc001600030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 57,
+    "volume": 50,
+    "bass": 49,
+    "middle": 39,
+    "treble": 64,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 49,
+    "presence": 78,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Compressor",
+     "sustain": 0
+    },
+    "mod": {
+     "on": true,
+     "type": "Harmonic Tremolo",
+     "speed": 27,
+     "depth": 33,
+     "xover": 54,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 10,
+     "feedback": 30,
+     "age": 0,
+     "ms": 220
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 0,
+     "mix": 51,
+     "tone": 0,
+     "drip": 65
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "name": "LONESTAR BLUES",
+   "raw": "06353643253629000002434a010210532a32323200061e172d00323200000c19154f3232010100104501323223013d00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 53,
+    "volume": 54,
+    "bass": 67,
+    "middle": 37,
+    "treble": 54,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 67,
+    "presence": 74,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 16,
+     "level": 83,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Bias Tremolo",
+     "speed": 30,
+     "depth": 23,
+     "width": 45
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 12,
+     "feedback": 25,
+     "tone": 79,
+     "ms": 291
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 16,
+     "tone": 69,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "name": "WEST COAST ROCK",
+   "raw": "09124d402d39290000013a340101143b2a3232320008171d000032320101190f03003232000100104501323254001e00030403000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 18,
+    "volume": 77,
+    "bass": 64,
+    "middle": 45,
+    "treble": 57,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 58,
+    "presence": 52,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 20,
+     "level": 59,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 29,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 25,
+     "feedback": 15,
+     "pong": false,
+     "ms": 84
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 16,
+     "tone": 69,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "name": "UK INVASION",
+   "raw": "071d32533e53290000003b32000f213500323232000202481a00323200022c47020132320103000a3900323249003e00030403000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 29,
+    "volume": 50,
+    "bass": 83,
+    "middle": 62,
+    "treble": 83,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 59,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "OG Fuzz",
+     "fuzz": 33,
+     "level": 53
+    },
+    "mod": {
+     "on": false,
+     "type": "Eclipse Flanger",
+     "rate": 2,
+     "range": 72,
+     "color": 26
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 44,
+     "feedback": 71,
+     "age": 1,
+     "ms": 73
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 0,
+     "mix": 10,
+     "tone": 57,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "name": "BRIT CRUNCH",
+   "raw": "073f3c3d324129000000483d0107113b47323232000400481a003232010216291301323201042111460132320c013f00030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 63,
+    "volume": 60,
+    "bass": 61,
+    "middle": 50,
+    "treble": 65,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 72,
+    "presence": 61,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Rodent",
+     "dist": 17,
+     "level": 59,
+     "tone": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 22,
+     "feedback": 41,
+     "age": 1,
+     "ms": 268
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 33,
+     "mix": 17,
+     "tone": 70,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "name": "MIDLANDS METAL",
+   "raw": "0864342d524a29011401464b010052564b3232320000000715013232000207120c0032320002001418013232bc003f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Plexi",
+    "gain": 100,
+    "volume": 52,
+    "bass": 45,
+    "middle": 82,
+    "treble": 74,
+    "isf": 41,
+    "gate_level": 20,
+    "resonance": 70,
+    "presence": 75,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 82,
+     "tone": 86
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 0,
+     "depth": 7,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 7,
+     "feedback": 18,
+     "age": 0,
+     "ms": 188
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 0,
+     "mix": 20,
+     "tone": 24,
+     "drip": 1
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "name": "SURF'S UP",
+   "raw": "00333f47184700000002505000001d294b3232320008173500013232000244330a013232010248604d643232a5003e00030401000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 51,
+    "volume": 63,
+    "bass": 71,
+    "middle": 24,
+    "treble": 71,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 80,
+    "presence": 80,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 29,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 53,
+     "width": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 68,
+     "feedback": 51,
+     "age": 1,
+     "ms": 165
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 72,
+     "mix": 96,
+     "tone": 77,
+     "drip": 100
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "name": "WOODSTOCK STAGE",
+   "raw": "0842572a455b440000013854000f1f4764003232000502390000323200022f0d050132320102371c1f343232c8003f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Plexi",
+    "gain": 66,
+    "volume": 87,
+    "bass": 42,
+    "middle": 69,
+    "treble": 91,
+    "isf": 68,
+    "gate_level": 0,
+    "resonance": 56,
+    "presence": 84,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "OG Fuzz",
+     "fuzz": 31,
+     "level": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Vibe",
+     "speed": 2,
+     "depth": 57,
+     "level": 0,
+     "mode": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 47,
+     "feedback": 13,
+     "age": 1,
+     "ms": 200
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 55,
+     "mix": 28,
+     "tone": 31,
+     "drip": 52
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "name": "GRUNGE RIG",
+   "raw": "06481f2c3b3217010a022b30010664312900323201003a100001323200011c11260032320002233546303232e7014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 72,
+    "volume": 31,
+    "bass": 44,
+    "middle": 59,
+    "treble": 50,
+    "isf": 23,
+    "gate_level": 10,
+    "resonance": 43,
+    "presence": 48,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "OG Dist",
+     "dist": 100,
+     "level": 49,
+     "tone": 41
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 58,
+     "depth": 16,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 28,
+     "feedback": 17,
+     "pong": false,
+     "ms": 487
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 35,
+     "mix": 53,
+     "tone": 70,
+     "drip": 48
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "name": "NEW WAVE ERA",
+   "raw": "003e483c3d446400000200110005160a38013232010008640001323200011a141e00323200002724200132328b013e00030403000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 62,
+    "volume": 72,
+    "bass": 60,
+    "middle": 61,
+    "treble": 68,
+    "isf": 100,
+    "gate_level": 0,
+    "resonance": 0,
+    "presence": 17,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Yellow Drive",
+     "drive": 22,
+     "level": 10,
+     "tone": 56
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 8,
+     "depth": 100,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 26,
+     "feedback": 20,
+     "pong": false,
+     "ms": 395
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 39,
+     "mix": 36,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "name": "BROWN SOUND",
+   "raw": "03243d3832434d010a0141540000263a4a003232010403270000323201000f1a212c3232010126134d213232ad013f00030406000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 36,
+    "volume": 61,
+    "bass": 56,
+    "middle": 50,
+    "treble": 67,
+    "isf": 77,
+    "gate_level": 10,
+    "resonance": 65,
+    "presence": 84,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 38,
+     "tone": 58
+    },
+    "mod": {
+     "on": true,
+     "type": "Vintage Phase",
+     "speed": 3
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 15,
+     "feedback": 26,
+     "tone": 44,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 38,
+     "mix": 19,
+     "tone": 77,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "name": "METALLIC RIFFS",
+   "raw": "054c4a3900504401380231600100364741003232000001302301323200001812232f32320004370e1f013232c4013f00030406000a01010000000000",
+   "settings": {
+    "voice": "St. James 100",
+    "gain": 76,
+    "volume": 74,
+    "bass": 57,
+    "middle": 0,
+    "treble": 80,
+    "isf": 68,
+    "gate_level": 56,
+    "resonance": 49,
+    "presence": 96,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 54,
+     "tone": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 1,
+     "depth": 48,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 24,
+     "feedback": 18,
+     "tone": 47,
+     "ms": 452
+    },
+    "reverb": {
+     "on": false,
+     "type": "Cathedral",
+     "size": 55,
+     "mix": 14,
+     "tone": 31,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "name": "JAZZ ROOM",
+   "raw": "0632373f24141700000213100100090e2900323200081818270132320101251600003232010100144300323232003e00030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 50,
+    "volume": 55,
+    "bass": 63,
+    "middle": 36,
+    "treble": 20,
+    "isf": 23,
+    "gate_level": 0,
+    "resonance": 19,
+    "presence": 16,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 9,
+     "tone": 14
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 24,
+     "depth": 24,
+     "width": 39
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 37,
+     "feedback": 22,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 20,
+     "tone": 67,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "name": "SWAMP BLUES GRIT",
+   "raw": "03124b45243047000002453f0109092f2932323200040525290032320002111414013232010100162342323218013f02030004000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 18,
+    "volume": 75,
+    "bass": 69,
+    "middle": 36,
+    "treble": 48,
+    "isf": 71,
+    "gate_level": 0,
+    "resonance": 69,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Smile Fuzz",
+     "fuzz": 9,
+     "level": 47
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 5
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 17,
+     "feedback": 20,
+     "age": 1,
+     "ms": 280
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 22,
+     "tone": 35,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "name": "90's BIG DRIVE",
+   "raw": "0a1a583f3a2908010f02302b0101193535003232000107350301323200020f1a18013232000100131021323246014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Rec",
+    "gain": 26,
+    "volume": 88,
+    "bass": 63,
+    "middle": 58,
+    "treble": 41,
+    "isf": 8,
+    "gate_level": 15,
+    "resonance": 48,
+    "presence": 43,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 25,
+     "level": 53,
+     "tone": 53
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 7,
+     "depth": 53,
+     "width": 3,
+     "range": 1
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 26,
+     "age": 1,
+     "ms": 326
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 19,
+     "tone": 16,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "name": "LONDON CLUB CLEAN",
+   "raw": "00581d4a233500000002403f01011a40343232320000072c3232323200022732323232320001382a1a523232ad011f00030301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 88,
+    "volume": 29,
+    "bass": 74,
+    "middle": 35,
+    "treble": 53,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 26,
+     "level": 64,
+     "tone": 52
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 7,
+     "depth": 44,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 39,
+     "feedback": 50,
+     "age": 50,
+     "ms": 429
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 56,
+     "mix": 42,
+     "tone": 26,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "name": "POP PUNK DRIVE",
+   "raw": "042d392a2e4557011e00493d01040838273232320003072c3232323200011708000032320000160f3242323278003e00020306000a01010000000000",
+   "settings": {
+    "voice": "Series One 100",
+    "gain": 45,
+    "volume": 57,
+    "bass": 42,
+    "middle": 46,
+    "treble": 69,
+    "isf": 87,
+    "gate_level": 30,
+    "resonance": 73,
+    "presence": 61,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Blue Drive",
+     "gain": 8,
+     "level": 56,
+     "tone": 39
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 23,
+     "feedback": 8,
+     "pong": false,
+     "ms": 120
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 22,
+     "mix": 15,
+     "tone": 50,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "name": "NU METAL",
+   "raw": "0a534c3b1c3b64012e024429000210133e0132320004024f0001323201010e14190032320001222c4e01323251013f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Rec",
+    "gain": 83,
+    "volume": 76,
+    "bass": 59,
+    "middle": 28,
+    "treble": 59,
+    "isf": 100,
+    "gate_level": 46,
+    "resonance": 68,
+    "presence": 41,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "TS Drive",
+     "drive": 16,
+     "level": 19,
+     "tone": 62
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 2
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 14,
+     "feedback": 20,
+     "pong": false,
+     "ms": 337
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 34,
+     "mix": 44,
+     "tone": 78,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "name": "SOLO FUNK",
+   "raw": "00641a2a2b3d320000004029010d4f4f3e00323201092f2f0001323201010c0014013232000300046401323218013f00030403000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 100,
+    "volume": 26,
+    "bass": 42,
+    "middle": 43,
+    "treble": 61,
+    "isf": 50,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 41,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Env Filter",
+     "gain": 79,
+     "peak": 79,
+     "mode": 62
+    },
+    "mod": {
+     "on": true,
+     "type": "Vibrato",
+     "speed": 47,
+     "depth": 47
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 12,
+     "feedback": 0,
+     "pong": true,
+     "ms": 280
+    },
+    "reverb": {
+     "on": false,
+     "type": "Chamber",
+     "size": 0,
+     "mix": 4,
+     "tone": 100,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "name": "MODERN PSYCH ROCK",
+   "raw": "0907402f352c4e000000433100043c172f0032320100030764013232010420310f3932320001003550013232de003f00030404000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 7,
+    "volume": 64,
+    "bass": 47,
+    "middle": 53,
+    "treble": 44,
+    "isf": 78,
+    "gate_level": 0,
+    "resonance": 67,
+    "presence": 49,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Blue Drive",
+     "gain": 60,
+     "level": 23,
+     "tone": 47
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 3,
+     "depth": 7,
+     "wide": true
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 32,
+     "feedback": 49,
+     "shimmer": 57,
+     "ms": 222
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 53,
+     "tone": 80,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "name": "POWER POP",
+   "raw": "0315444834361f000001443900031f2c56003232010004040001323201000c090f1e3232000100291c003232de004000030403000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 21,
+    "volume": 68,
+    "bass": 72,
+    "middle": 52,
+    "treble": 54,
+    "isf": 31,
+    "gate_level": 0,
+    "resonance": 68,
+    "presence": 57,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "K Drive",
+     "gain": 31,
+     "level": 44,
+     "treble": 86
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 4,
+     "depth": 4,
+     "wide": false
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 12,
+     "feedback": 9,
+     "tone": 30,
+     "ms": 222
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 41,
+     "tone": 28,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "name": "MATH ROCK AMBIANCE",
+   "raw": "064e4a2c374122000002392c010b36352900323200081f221800323200001623371f32320104430d26303232aa022700030401000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 78,
+    "volume": 74,
+    "bass": 44,
+    "middle": 55,
+    "treble": 65,
+    "isf": 34,
+    "gate_level": 0,
+    "resonance": 57,
+    "presence": 44,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Compressor",
+     "sustain": 54
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 31,
+     "depth": 34,
+     "width": 24
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 22,
+     "feedback": 35,
+     "tone": 31,
+     "ms": 682
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 67,
+     "mix": 13,
+     "tone": 38,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "name": "JUST DJENT",
+   "raw": "03564948243047011d02453f010200462d3232320003072c323232320102111432013232000019164f4232328e013d02030006000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 86,
+    "volume": 73,
+    "bass": 72,
+    "middle": 36,
+    "treble": 48,
+    "isf": 71,
+    "gate_level": 29,
+    "resonance": 69,
+    "presence": 63,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 70,
+     "tone": 45
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 17,
+     "feedback": 20,
+     "age": 1,
+     "ms": 398
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 25,
+     "mix": 22,
+     "tone": 79,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "name": "METALCORE CHUG",
+   "raw": "0b483a333b38170146024f4901020031290032320001053b3a0032320001120e2600323200001f2224303232e7014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton 6L6",
+    "gain": 72,
+    "volume": 58,
+    "bass": 51,
+    "middle": 59,
+    "treble": 56,
+    "isf": 23,
+    "gate_level": 70,
+    "resonance": 79,
+    "presence": 73,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 49,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 5,
+     "depth": 59,
+     "width": 58,
+     "range": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 18,
+     "feedback": 14,
+     "pong": false,
+     "ms": 487
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 31,
+     "mix": 34,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "name": "SPAGHETTI WESTERN",
+   "raw": "01491e1a394208000002393b01071a356400323201081c280d00323201020f1a0b0032320102643710213232b0003e00030402000a01010000000000",
+   "settings": {
+    "voice": "Artisan 30",
+    "gain": 73,
+    "volume": 30,
+    "bass": 26,
+    "middle": 57,
+    "treble": 66,
+    "isf": 8,
+    "gate_level": 0,
+    "resonance": 57,
+    "presence": 59,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Rodent",
+     "dist": 26,
+     "level": 53,
+     "tone": 100
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 28,
+     "depth": 40,
+     "width": 13
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 26,
+     "age": 0,
+     "ms": 176
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 100,
+     "mix": 55,
+     "tone": 16,
+     "drip": 33
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "name": "DESERT CRUNCH",
+   "raw": "074840413e3c57000002482d000336263632323201030a0e1b01323201022c483001323201033d0c5c4232325a021f00010004000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 72,
+    "volume": 64,
+    "bass": 65,
+    "middle": 62,
+    "treble": 60,
+    "isf": 87,
+    "gate_level": 0,
+    "resonance": 72,
+    "presence": 45,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "K Drive",
+     "gain": 54,
+     "level": 38,
+     "treble": 54
+    },
+    "mod": {
+     "on": true,
+     "type": "Phaser",
+     "speed": 10,
+     "depth": 14,
+     "width": 27,
+     "res": 1
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 44,
+     "feedback": 72,
+     "age": 1,
+     "ms": 602
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 61,
+     "mix": 12,
+     "tone": 92,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "name": "SLUDGE FUZZ",
+   "raw": "09392d542e3719011e015140010946643632323201080d0f3901323200020f20200032320000331320423232a2013f00010003000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 57,
+    "volume": 45,
+    "bass": 84,
+    "middle": 46,
+    "treble": 55,
+    "isf": 25,
+    "gate_level": 30,
+    "resonance": 81,
+    "presence": 64,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Smile Fuzz",
+     "fuzz": 70,
+     "level": 100
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 13,
+     "depth": 15,
+     "width": 57
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 32,
+     "age": 0,
+     "ms": 418
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 51,
+     "mix": 19,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "name": "NEO-SOUL",
+   "raw": "06303a331f1e220000023c46010c084229003232000623151201323201000f2302293232010303032130323249002700030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 48,
+    "volume": 58,
+    "bass": 51,
+    "middle": 31,
+    "treble": 30,
+    "isf": 34,
+    "gate_level": 0,
+    "resonance": 60,
+    "presence": 70,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Squash",
+     "amount": 8,
+     "level": 66
+    },
+    "mod": {
+     "on": false,
+     "type": "Bias Tremolo",
+     "speed": 35,
+     "depth": 21,
+     "width": 18
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 15,
+     "feedback": 35,
+     "tone": 41,
+     "ms": 73
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 3,
+     "mix": 3,
+     "tone": 33,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "name": "CHICKEN PICKIN'",
+   "raw": "0043262b404617000002272a010c003b3e0032320008291b000132320101370b040032320002182e4830323260003e00030402000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 67,
+    "volume": 38,
+    "bass": 43,
+    "middle": 64,
+    "treble": 70,
+    "isf": 23,
+    "gate_level": 0,
+    "resonance": 39,
+    "presence": 42,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Squash",
+     "amount": 0,
+     "level": 59
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 41,
+     "depth": 27,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 55,
+     "feedback": 11,
+     "pong": false,
+     "ms": 96
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 24,
+     "mix": 46,
+     "tone": 72,
+     "drip": 48
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "name": "SHOEGAZE WALLOFSOUND",
+   "raw": "075e2a382c593c011400383b0108262c3200323201090e400000323201040c1f212c3232010026134d213232ad012700030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 94,
+    "volume": 42,
+    "bass": 56,
+    "middle": 44,
+    "treble": 89,
+    "isf": 60,
+    "gate_level": 20,
+    "resonance": 56,
+    "presence": 59,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Pie Fuzz",
+     "fuzz": 38,
+     "level": 44,
+     "tone": 50
+    },
+    "mod": {
+     "on": true,
+     "type": "Vibrato",
+     "speed": 14,
+     "depth": 64
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 12,
+     "feedback": 31,
+     "shimmer": 44,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 38,
+     "mix": 19,
+     "tone": 77,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "name": "AC SIM WARM",
+   "raw": "0e3e413d3f1d140128025f3200000c2f2500323200081019000032320101131200003232010100222221323232003d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 62,
+    "volume": 65,
+    "bass": 61,
+    "middle": 63,
+    "treble": 29,
+    "isf": 20,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 47
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 16,
+     "depth": 25,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 19,
+     "feedback": 18,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 34,
+     "tone": 34,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "name": "AC SIM BRIGHT",
+   "raw": "0e3e3d2b40444c0128025f3201000c2a2500323200081019000032320001131200003232000000231200323232003d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 62,
+    "volume": 61,
+    "bass": 43,
+    "middle": 64,
+    "treble": 68,
+    "isf": 76,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 16,
+     "depth": 25,
+     "width": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 19,
+     "feedback": 18,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 0,
+     "mix": 35,
+     "tone": 18,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "name": "AC SIM STUDIO",
+   "raw": "0e46503e202a060128025f3201000c4025003232000817192e0032320102151f40013232010017231201323212033d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 70,
+    "volume": 80,
+    "bass": 62,
+    "middle": 32,
+    "treble": 42,
+    "isf": 6,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 64
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 25,
+     "width": 46
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 21,
+     "feedback": 31,
+     "age": 1,
+     "ms": 786
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 23,
+     "mix": 35,
+     "tone": 18,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "name": "GLASSY CLEAN",
+   "raw": "00581d37233000000002403f0100323d313232320000072c3232323200021c32323232320101381e1a523232ad013e00030301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 88,
+    "volume": 29,
+    "bass": 55,
+    "middle": 35,
+    "treble": 48,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 50,
+     "tone": 61
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 7,
+     "depth": 44,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 28,
+     "feedback": 50,
+     "age": 50,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 56,
+     "mix": 30,
+     "tone": 26,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "name": "BLUES CRUNCH",
+   "raw": "02304d442e4057000000493d01040838273232320003072c3232323200011e0a00003232010213123242323278003e00020304000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 48,
+    "volume": 77,
+    "bass": 68,
+    "middle": 46,
+    "treble": 64,
+    "isf": 87,
+    "gate_level": 0,
+    "resonance": 73,
+    "presence": 61,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Blue Drive",
+     "gain": 8,
+     "level": 56,
+     "tone": 39
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 30,
+     "feedback": 10,
+     "pong": false,
+     "ms": 120
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 19,
+     "mix": 18,
+     "tone": 50,
+     "drip": 66
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "name": "ARENA LEAD",
+   "raw": "035a493c1d3e47010b02424901001f502d3232320003072c323232320101081f32013232010119024f423232c5013f02030006000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 90,
+    "volume": 73,
+    "bass": 60,
+    "middle": 29,
+    "treble": 62,
+    "isf": 71,
+    "gate_level": 11,
+    "resonance": 66,
+    "presence": 73,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 31,
+     "tone": 80
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 8,
+     "feedback": 31,
+     "pong": true,
+     "ms": 453
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 25,
+     "mix": 2,
+     "tone": 79,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "name": "BIG CHIME",
+   "raw": "014d3a363c4259000000535600000a2931323232000004323232323201035229320032320104201900423232aa014002070303000a01010000000000",
+   "settings": {
+    "voice": "Artisan 30",
+    "gain": 77,
+    "volume": 58,
+    "bass": 54,
+    "middle": 60,
+    "treble": 66,
+    "isf": 89,
+    "gate_level": 0,
+    "resonance": 83,
+    "presence": 86,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 10,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 4,
+     "depth": 50,
+     "wide": true
+    },
+    "delay": {
+     "on": true,
+     "type": "Multi-Tap Delay",
+     "mix": 82,
+     "feedback": 41,
+     "pong": false,
+     "ms": 426
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 32,
+     "mix": 25,
+     "tone": 0,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "name": "INDIE CRUNCH",
+   "raw": "02414e442d3d48010a002d2c010029482832323200000d0e1e32323200000d1c246432320000230a19423232a8013e00010001000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 65,
+    "volume": 78,
+    "bass": 68,
+    "middle": 45,
+    "treble": 61,
+    "isf": 72,
+    "gate_level": 10,
+    "resonance": 45,
+    "presence": 44,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 41,
+     "tone": 72
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 13,
+     "depth": 14,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 13,
+     "feedback": 28,
+     "tone": 100,
+     "ms": 424
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 35,
+     "mix": 10,
+     "tone": 25,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "name": "FUZZ STACK",
+   "raw": "022851242f454f0114012c4801082b303132323200050719480032320002100a160132320100230b194232322a013e00030006000a01010000000000",
+   "settings": {
+    "voice": "St. James EL34",
+    "gain": 40,
+    "volume": 81,
+    "bass": 36,
+    "middle": 47,
+    "treble": 69,
+    "isf": 79,
+    "gate_level": 20,
+    "resonance": 44,
+    "presence": 72,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Pie Fuzz",
+     "fuzz": 43,
+     "level": 48,
+     "tone": 49
+    },
+    "mod": {
+     "on": false,
+     "type": "Vibe",
+     "speed": 7,
+     "depth": 25,
+     "level": 72,
+     "mode": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 16,
+     "feedback": 10,
+     "age": 1,
+     "ms": 298
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 35,
+     "mix": 11,
+     "tone": 25,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "name": "AMBIENT ECHOES",
+   "raw": "00521a44515144000000372f010b0f2403040506010820230304050601043d2e0314050601042f500504050697023f01020301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 82,
+    "volume": 26,
+    "bass": 68,
+    "middle": 81,
+    "treble": 81,
+    "isf": 68,
+    "gate_level": 0,
+    "resonance": 55,
+    "presence": 47,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Compressor",
+     "sustain": 15
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 32,
+     "depth": 35,
+     "width": 3
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 61,
+     "feedback": 46,
+     "shimmer": 20,
+     "ms": 663
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 47,
+     "mix": 80,
+     "tone": 5,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "name": "TIGHT ROCK",
+   "raw": "042f3a523a3549012e002c26010200103b04050600010b55030405060001141f0304050601011e04310405065e014000020306000a01010000000000",
+   "settings": {
+    "voice": "Series One 100",
+    "gain": 47,
+    "volume": 58,
+    "bass": 82,
+    "middle": 58,
+    "treble": 53,
+    "isf": 73,
+    "gate_level": 46,
+    "resonance": 44,
+    "presence": 38,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 16,
+     "tone": 59
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 11,
+     "depth": 85,
+     "width": 3,
+     "range": 4
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 20,
+     "feedback": 31,
+     "pong": true,
+     "ms": 350
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 30,
+     "mix": 4,
+     "tone": 49,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "name": "MODERN METAL",
+   "raw": "054e4c250c36150155022d45000200171e040506000401020304050601011a290300050600003c08640405065e013f02030406000a01010000000000",
+   "settings": {
+    "voice": "St. James 100",
+    "gain": 78,
+    "volume": 76,
+    "bass": 37,
+    "middle": 12,
+    "treble": 54,
+    "isf": 21,
+    "gate_level": 85,
+    "resonance": 45,
+    "presence": 69,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 23,
+     "tone": 30
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 1
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 26,
+     "feedback": 41,
+     "pong": false,
+     "ms": 350
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 60,
+     "mix": 8,
+     "tone": 100,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "name": "HARMONIC TWIN",
+   "raw": "06393231274029000002314e000b00394032323201071b213600323200020a1e320032320102003300413232dc001600030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 57,
+    "volume": 50,
+    "bass": 49,
+    "middle": 39,
+    "treble": 64,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 49,
+    "presence": 78,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Compressor",
+     "sustain": 0
+    },
+    "mod": {
+     "on": true,
+     "type": "Harmonic Tremolo",
+     "speed": 27,
+     "depth": 33,
+     "xover": 54,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 10,
+     "feedback": 30,
+     "age": 0,
+     "ms": 220
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 0,
+     "mix": 51,
+     "tone": 0,
+     "drip": 65
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "name": "LONESTAR BLUES",
+   "raw": "06353643253629000002434a010210532a32323200061e172d00323200000c19154f3232010100104501323223013d00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 53,
+    "volume": 54,
+    "bass": 67,
+    "middle": 37,
+    "treble": 54,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 67,
+    "presence": 74,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 16,
+     "level": 83,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Bias Tremolo",
+     "speed": 30,
+     "depth": 23,
+     "width": 45
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 12,
+     "feedback": 25,
+     "tone": 79,
+     "ms": 291
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 16,
+     "tone": 69,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 54,
+   "name": "WEST COAST ROCK",
+   "raw": "09124d402d39290000013a340101143b2a3232320008171d000032320101190f03003232000100104501323254001e00030403000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 18,
+    "volume": 77,
+    "bass": 64,
+    "middle": 45,
+    "treble": 57,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 58,
+    "presence": 52,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 20,
+     "level": 59,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 29,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 25,
+     "feedback": 15,
+     "pong": false,
+     "ms": 84
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 16,
+     "tone": 69,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 55,
+   "name": "UK INVASION",
+   "raw": "071d32533e53290000003b32000f213500323232000202481a00323200022c47020132320103000a3900323249003e00030403000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 29,
+    "volume": 50,
+    "bass": 83,
+    "middle": 62,
+    "treble": 83,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 59,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "OG Fuzz",
+     "fuzz": 33,
+     "level": 53
+    },
+    "mod": {
+     "on": false,
+     "type": "Eclipse Flanger",
+     "rate": 2,
+     "range": 72,
+     "color": 26
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 44,
+     "feedback": 71,
+     "age": 1,
+     "ms": 73
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 0,
+     "mix": 10,
+     "tone": 57,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 56,
+   "name": "BRIT CRUNCH",
+   "raw": "073f3c3d324129000000483d0107113b47323232000400481a003232010216291301323201042111460132320c013f00030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 63,
+    "volume": 60,
+    "bass": 61,
+    "middle": 50,
+    "treble": 65,
+    "isf": 41,
+    "gate_level": 0,
+    "resonance": 72,
+    "presence": 61,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Rodent",
+     "dist": 17,
+     "level": 59,
+     "tone": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 22,
+     "feedback": 41,
+     "age": 1,
+     "ms": 268
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 33,
+     "mix": 17,
+     "tone": 70,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 57,
+   "name": "MIDLANDS METAL",
+   "raw": "0864342d524a29011401464b010052564b3232320000000715013232000207120c0032320002001418013232bc003f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Plexi",
+    "gain": 100,
+    "volume": 52,
+    "bass": 45,
+    "middle": 82,
+    "treble": 74,
+    "isf": 41,
+    "gate_level": 20,
+    "resonance": 70,
+    "presence": 75,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 82,
+     "tone": 86
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 0,
+     "depth": 7,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 7,
+     "feedback": 18,
+     "age": 0,
+     "ms": 188
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 0,
+     "mix": 20,
+     "tone": 24,
+     "drip": 1
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 58,
+   "name": "SURF'S UP",
+   "raw": "00333f47184700000002505000001d294b3232320008173500013232000244330a013232010248604d643232a5003e00030401000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 51,
+    "volume": 63,
+    "bass": 71,
+    "middle": 24,
+    "treble": 71,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 80,
+    "presence": 80,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 29,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 53,
+     "width": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 68,
+     "feedback": 51,
+     "age": 1,
+     "ms": 165
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 72,
+     "mix": 96,
+     "tone": 77,
+     "drip": 100
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 59,
+   "name": "WOODSTOCK STAGE",
+   "raw": "0842572a455b440000013854000f1f4764003232000502390000323200022f0d050132320102371c1f343232c8003f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Plexi",
+    "gain": 66,
+    "volume": 87,
+    "bass": 42,
+    "middle": 69,
+    "treble": 91,
+    "isf": 68,
+    "gate_level": 0,
+    "resonance": 56,
+    "presence": 84,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "OG Fuzz",
+     "fuzz": 31,
+     "level": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Vibe",
+     "speed": 2,
+     "depth": 57,
+     "level": 0,
+     "mode": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 47,
+     "feedback": 13,
+     "age": 1,
+     "ms": 200
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 55,
+     "mix": 28,
+     "tone": 31,
+     "drip": 52
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 60,
+   "name": "GRUNGE RIG",
+   "raw": "06481f2c3b3217010a022b30010664312900323201003a100001323200011c11260032320002233546303232e7014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 72,
+    "volume": 31,
+    "bass": 44,
+    "middle": 59,
+    "treble": 50,
+    "isf": 23,
+    "gate_level": 10,
+    "resonance": 43,
+    "presence": 48,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "OG Dist",
+     "dist": 100,
+     "level": 49,
+     "tone": 41
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 58,
+     "depth": 16,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 28,
+     "feedback": 17,
+     "pong": false,
+     "ms": 487
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 35,
+     "mix": 53,
+     "tone": 70,
+     "drip": 48
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 61,
+   "name": "NEW WAVE ERA",
+   "raw": "003e483c3d446400000200110005160a38013232010008640001323200011a141e00323200002724200132328b013e00030403000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 62,
+    "volume": 72,
+    "bass": 60,
+    "middle": 61,
+    "treble": 68,
+    "isf": 100,
+    "gate_level": 0,
+    "resonance": 0,
+    "presence": 17,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Yellow Drive",
+     "drive": 22,
+     "level": 10,
+     "tone": 56
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 8,
+     "depth": 100,
+     "wide": false
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 26,
+     "feedback": 20,
+     "pong": false,
+     "ms": 395
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 39,
+     "mix": 36,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 62,
+   "name": "BROWN SOUND",
+   "raw": "03243d3832434d010a0141540000263a4a003232010403270000323201000f1a212c3232010126134d213232ad013f00030406000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 36,
+    "volume": 61,
+    "bass": 56,
+    "middle": 50,
+    "treble": 67,
+    "isf": 77,
+    "gate_level": 10,
+    "resonance": 65,
+    "presence": 84,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 38,
+     "tone": 58
+    },
+    "mod": {
+     "on": true,
+     "type": "Vintage Phase",
+     "speed": 3
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 15,
+     "feedback": 26,
+     "tone": 44,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 38,
+     "mix": 19,
+     "tone": 77,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 63,
+   "name": "METALLIC RIFFS",
+   "raw": "054c4a3900504401380231600100364741003232000001302301323200001812232f32320004370e1f013232c4013f00030406000a01010000000000",
+   "settings": {
+    "voice": "St. James 100",
+    "gain": 76,
+    "volume": 74,
+    "bass": 57,
+    "middle": 0,
+    "treble": 80,
+    "isf": 68,
+    "gate_level": 56,
+    "resonance": 49,
+    "presence": 96,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 54,
+     "tone": 71
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 1,
+     "depth": 48,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 24,
+     "feedback": 18,
+     "tone": 47,
+     "ms": 452
+    },
+    "reverb": {
+     "on": false,
+     "type": "Cathedral",
+     "size": 55,
+     "mix": 14,
+     "tone": 31,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 64,
+   "name": "JAZZ ROOM",
+   "raw": "0632373f24141700000213100100090e2900323200081818270132320101251600003232010100144300323232003e00030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 50,
+    "volume": 55,
+    "bass": 63,
+    "middle": 36,
+    "treble": 20,
+    "isf": 23,
+    "gate_level": 0,
+    "resonance": 19,
+    "presence": 16,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 9,
+     "tone": 14
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 24,
+     "depth": 24,
+     "width": 39
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 37,
+     "feedback": 22,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 20,
+     "tone": 67,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 65,
+   "name": "SWAMP BLUES GRIT",
+   "raw": "03124b45243047000002453f0109092f2932323200040525290032320002111414013232010100162342323218013f02030004000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 18,
+    "volume": 75,
+    "bass": 69,
+    "middle": 36,
+    "treble": 48,
+    "isf": 71,
+    "gate_level": 0,
+    "resonance": 69,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Smile Fuzz",
+     "fuzz": 9,
+     "level": 47
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 5
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 17,
+     "feedback": 20,
+     "age": 1,
+     "ms": 280
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 22,
+     "tone": 35,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 66,
+   "name": "90's BIG DRIVE",
+   "raw": "0a1a583f3a2908010f02302b0101193535003232000107350301323200020f1a18013232000100131021323246014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Rec",
+    "gain": 26,
+    "volume": 88,
+    "bass": 63,
+    "middle": 58,
+    "treble": 41,
+    "isf": 8,
+    "gate_level": 15,
+    "resonance": 48,
+    "presence": 43,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 25,
+     "level": 53,
+     "tone": 53
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 7,
+     "depth": 53,
+     "width": 3,
+     "range": 1
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 26,
+     "age": 1,
+     "ms": 326
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 19,
+     "tone": 16,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 67,
+   "name": "LONDON CLUB CLEAN",
+   "raw": "00581d4a233500000002403f01011a40343232320000072c3232323200022732323232320001382a1a523232ad011f00030301000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 88,
+    "volume": 29,
+    "bass": 74,
+    "middle": 35,
+    "treble": 53,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 63,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Drive",
+     "gain": 26,
+     "level": 64,
+     "tone": 52
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 7,
+     "depth": 44,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 39,
+     "feedback": 50,
+     "age": 50,
+     "ms": 429
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 56,
+     "mix": 42,
+     "tone": 26,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 68,
+   "name": "POP PUNK DRIVE",
+   "raw": "042d392a2e4557011e00493d01040838273232320003072c3232323200011708000032320000160f3242323278003e00020306000a01010000000000",
+   "settings": {
+    "voice": "Series One 100",
+    "gain": 45,
+    "volume": 57,
+    "bass": 42,
+    "middle": 46,
+    "treble": 69,
+    "isf": 87,
+    "gate_level": 30,
+    "resonance": 73,
+    "presence": 61,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Blue Drive",
+     "gain": 8,
+     "level": 56,
+     "tone": 39
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 23,
+     "feedback": 8,
+     "pong": false,
+     "ms": 120
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 22,
+     "mix": 15,
+     "tone": 50,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 69,
+   "name": "NU METAL",
+   "raw": "0a534c3b1c3b64012e024429000210133e0132320004024f0001323201010e14190032320001222c4e01323251013f00030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Rec",
+    "gain": 83,
+    "volume": 76,
+    "bass": 59,
+    "middle": 28,
+    "treble": 59,
+    "isf": 100,
+    "gate_level": 46,
+    "resonance": 68,
+    "presence": 41,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "TS Drive",
+     "drive": 16,
+     "level": 19,
+     "tone": 62
+    },
+    "mod": {
+     "on": false,
+     "type": "Vintage Phase",
+     "speed": 2
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 14,
+     "feedback": 20,
+     "pong": false,
+     "ms": 337
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 34,
+     "mix": 44,
+     "tone": 78,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 70,
+   "name": "SOLO FUNK",
+   "raw": "00641a2a2b3d320000004029010d4f4f3e00323201092f2f0001323201010c0014013232000300046401323218013f00030403000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 100,
+    "volume": 26,
+    "bass": 42,
+    "middle": 43,
+    "treble": 61,
+    "isf": 50,
+    "gate_level": 0,
+    "resonance": 64,
+    "presence": 41,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Env Filter",
+     "gain": 79,
+     "peak": 79,
+     "mode": 62
+    },
+    "mod": {
+     "on": true,
+     "type": "Vibrato",
+     "speed": 47,
+     "depth": 47
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 12,
+     "feedback": 0,
+     "pong": true,
+     "ms": 280
+    },
+    "reverb": {
+     "on": false,
+     "type": "Chamber",
+     "size": 0,
+     "mix": 4,
+     "tone": 100,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 71,
+   "name": "MODERN PSYCH ROCK",
+   "raw": "0907402f352c4e000000433100043c172f0032320100030764013232010420310f3932320001003550013232de003f00030404000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 7,
+    "volume": 64,
+    "bass": 47,
+    "middle": 53,
+    "treble": 44,
+    "isf": 78,
+    "gate_level": 0,
+    "resonance": 67,
+    "presence": 49,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Blue Drive",
+     "gain": 60,
+     "level": 23,
+     "tone": 47
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 3,
+     "depth": 7,
+     "wide": true
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 32,
+     "feedback": 49,
+     "shimmer": 57,
+     "ms": 222
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 53,
+     "tone": 80,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 72,
+   "name": "POWER POP",
+   "raw": "0315444834361f000001443900031f2c56003232010004040001323201000c090f1e3232000100291c003232de004000030403000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 21,
+    "volume": 68,
+    "bass": 72,
+    "middle": 52,
+    "treble": 54,
+    "isf": 31,
+    "gate_level": 0,
+    "resonance": 68,
+    "presence": 57,
+    "gate": false,
+    "response": "EL34",
+    "pre": {
+     "on": false,
+     "type": "K Drive",
+     "gain": 31,
+     "level": 44,
+     "treble": 86
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 4,
+     "depth": 4,
+     "wide": false
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 12,
+     "feedback": 9,
+     "tone": 30,
+     "ms": 222
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 41,
+     "tone": 28,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 73,
+   "name": "MATH ROCK AMBIANCE",
+   "raw": "064e4a2c374122000002392c010b36352900323200081f221800323200001623371f32320104430d26303232aa022700030401000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 78,
+    "volume": 74,
+    "bass": 44,
+    "middle": 55,
+    "treble": 65,
+    "isf": 34,
+    "gate_level": 0,
+    "resonance": 57,
+    "presence": 44,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Compressor",
+     "sustain": 54
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 31,
+     "depth": 34,
+     "width": 24
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 22,
+     "feedback": 35,
+     "tone": 31,
+     "ms": 682
+    },
+    "reverb": {
+     "on": true,
+     "type": "Cathedral",
+     "size": 67,
+     "mix": 13,
+     "tone": 38,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "HT 40 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 74,
+   "name": "JUST DJENT",
+   "raw": "03564948243047011d02453f010200462d3232320003072c323232320102111432013232000019164f4232328e013d02030006000a01010000000000",
+   "settings": {
+    "voice": "HT Club 50",
+    "gain": 86,
+    "volume": 73,
+    "bass": 72,
+    "middle": 36,
+    "treble": 48,
+    "isf": 71,
+    "gate_level": 29,
+    "resonance": 69,
+    "presence": 63,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 70,
+     "tone": 45
+    },
+    "mod": {
+     "on": false,
+     "type": "Phaser",
+     "speed": 7,
+     "depth": 44,
+     "width": 50,
+     "res": 50
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 17,
+     "feedback": 20,
+     "age": 1,
+     "ms": 398
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 25,
+     "mix": 22,
+     "tone": 79,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 75,
+   "name": "METALCORE CHUG",
+   "raw": "0b483a333b38170146024f4901020031290032320001053b3a0032320001120e2600323200001f2224303232e7014000030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton 6L6",
+    "gain": 72,
+    "volume": 58,
+    "bass": 51,
+    "middle": 59,
+    "treble": 56,
+    "isf": 23,
+    "gate_level": 70,
+    "resonance": 79,
+    "presence": 73,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 49,
+     "tone": 41
+    },
+    "mod": {
+     "on": false,
+     "type": "Flanger",
+     "speed": 5,
+     "depth": 59,
+     "width": 58,
+     "range": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 18,
+     "feedback": 14,
+     "pong": false,
+     "ms": 487
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 31,
+     "mix": 34,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 76,
+   "name": "SPAGHETTI WESTERN",
+   "raw": "01491e1a394208000002393b01071a356400323201081c280d00323201020f1a0b0032320102643710213232b0003e00030402000a01010000000000",
+   "settings": {
+    "voice": "Artisan 30",
+    "gain": 73,
+    "volume": 30,
+    "bass": 26,
+    "middle": 57,
+    "treble": 66,
+    "isf": 8,
+    "gate_level": 0,
+    "resonance": 57,
+    "presence": 59,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Rodent",
+     "dist": 26,
+     "level": 53,
+     "tone": 100
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 28,
+     "depth": 40,
+     "width": 13
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 26,
+     "age": 0,
+     "ms": 176
+    },
+    "reverb": {
+     "on": true,
+     "type": "Spring",
+     "decay": 100,
+     "mix": 55,
+     "tone": 16,
+     "drip": 33
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 77,
+   "name": "DESERT CRUNCH",
+   "raw": "074840413e3c57000002482d000336263632323201030a0e1b01323201022c483001323201033d0c5c4232325a021f00010004000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 72,
+    "volume": 64,
+    "bass": 65,
+    "middle": 62,
+    "treble": 60,
+    "isf": 87,
+    "gate_level": 0,
+    "resonance": 72,
+    "presence": 45,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "K Drive",
+     "gain": 54,
+     "level": 38,
+     "treble": 54
+    },
+    "mod": {
+     "on": true,
+     "type": "Phaser",
+     "speed": 10,
+     "depth": 14,
+     "width": 27,
+     "res": 1
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 44,
+     "feedback": 72,
+     "age": 1,
+     "ms": 602
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 61,
+     "mix": 12,
+     "tone": 92,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 78,
+   "name": "SLUDGE FUZZ",
+   "raw": "09392d542e3719011e015140010946643632323201080d0f3901323200020f20200032320000331320423232a2013f00010003000a01010000000000",
+   "settings": {
+    "voice": "Ampton 800",
+    "gain": 57,
+    "volume": 45,
+    "bass": 84,
+    "middle": 46,
+    "treble": 55,
+    "isf": 25,
+    "gate_level": 30,
+    "resonance": 81,
+    "presence": 64,
+    "gate": true,
+    "response": "EL34",
+    "pre": {
+     "on": true,
+     "type": "Smile Fuzz",
+     "fuzz": 70,
+     "level": 100
+    },
+    "mod": {
+     "on": true,
+     "type": "Opto Tremolo",
+     "speed": 13,
+     "depth": 15,
+     "width": 57
+    },
+    "delay": {
+     "on": false,
+     "type": "Tape Echo",
+     "mix": 15,
+     "feedback": 32,
+     "age": 0,
+     "ms": 418
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 51,
+     "mix": 19,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Artisan 30 2x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 79,
+   "name": "NEO-SOUL",
+   "raw": "06303a331f1e220000023c46010c084229003232000623151201323201000f2302293232010303032130323249002700030402000a01010000000000",
+   "settings": {
+    "voice": "Ampton Twin",
+    "gain": 48,
+    "volume": 58,
+    "bass": 51,
+    "middle": 31,
+    "treble": 30,
+    "isf": 34,
+    "gate_level": 0,
+    "resonance": 60,
+    "presence": 70,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Squash",
+     "amount": 8,
+     "level": 66
+    },
+    "mod": {
+     "on": false,
+     "type": "Bias Tremolo",
+     "speed": 35,
+     "depth": 21,
+     "width": 18
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 15,
+     "feedback": 35,
+     "tone": 41,
+     "ms": 73
+    },
+    "reverb": {
+     "on": true,
+     "type": "Chamber",
+     "size": 3,
+     "mix": 3,
+     "tone": 33,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 80,
+   "name": "CHICKEN PICKIN'",
+   "raw": "0043262b404617000002272a010c003b3e0032320008291b000132320101370b040032320002182e4830323260003e00030402000a01010000000000",
+   "settings": {
+    "voice": "St. James 6L6",
+    "gain": 67,
+    "volume": 38,
+    "bass": 43,
+    "middle": 64,
+    "treble": 70,
+    "isf": 23,
+    "gate_level": 0,
+    "resonance": 39,
+    "presence": 42,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Red Squash",
+     "amount": 0,
+     "level": 59
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 41,
+     "depth": 27,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 55,
+     "feedback": 11,
+     "pong": false,
+     "ms": 96
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 24,
+     "mix": 46,
+     "tone": 72,
+     "drip": 48
+    },
+    "cabrig": {
+     "cab": "St. James 1x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 81,
+   "name": "SHOEGAZE WALLOFSOUND",
+   "raw": "075e2a382c593c011400383b0108262c3200323201090e400000323201040c1f212c3232010026134d213232ad012700030406000a01010000000000",
+   "settings": {
+    "voice": "Ampton Ace30",
+    "gain": 94,
+    "volume": 42,
+    "bass": 56,
+    "middle": 44,
+    "treble": 89,
+    "isf": 60,
+    "gate_level": 20,
+    "resonance": 56,
+    "presence": 59,
+    "gate": true,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "Pie Fuzz",
+     "fuzz": 38,
+     "level": 44,
+     "tone": 50
+    },
+    "mod": {
+     "on": true,
+     "type": "Vibrato",
+     "speed": 14,
+     "depth": 64
+    },
+    "delay": {
+     "on": true,
+     "type": "Shimmer Delay",
+     "mix": 12,
+     "feedback": 31,
+     "shimmer": 44,
+     "ms": 429
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 38,
+     "mix": 19,
+     "tone": 77,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Series One Pro 4x12",
+     "mic": "In The Room",
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 82,
+   "name": "AC SIM WARM",
+   "raw": "0e3e413d3f1d140128025f3200000c2f2500323200081019000032320101131200003232010100222221323232003d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 62,
+    "volume": 65,
+    "bass": 61,
+    "middle": 63,
+    "treble": 29,
+    "isf": 20,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 47
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 16,
+     "depth": 25,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 19,
+     "feedback": 18,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 34,
+     "tone": 34,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 83,
+   "name": "AC SIM BRIGHT",
+   "raw": "0e3e3d2b40444c0128025f3201000c2a2500323200081019000032320001131200003232000000231200323232003d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 62,
+    "volume": 61,
+    "bass": 43,
+    "middle": 64,
+    "treble": 68,
+    "isf": 76,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 42
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 16,
+     "depth": 25,
+     "width": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 19,
+     "feedback": 18,
+     "pong": false,
+     "ms": 50
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 0,
+     "mix": 35,
+     "tone": 18,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 84,
+   "name": "AC SIM STUDIO",
+   "raw": "0e46503e202a060128025f3201000c4025003232000817192e0032320102151f40013232010017231201323212033d00030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic Sim",
+    "gain": 70,
+    "volume": 80,
+    "bass": 62,
+    "middle": 32,
+    "treble": 42,
+    "isf": 6,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Valve Boost",
+     "boost": 12,
+     "tone": 64
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 25,
+     "width": 46
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 21,
+     "feedback": 31,
+     "age": 1,
+     "ms": 786
+    },
+    "reverb": {
+     "on": true,
+     "type": "Hall",
+     "size": 23,
+     "mix": 35,
+     "tone": 18,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 85,
+   "name": "CLASSIC ROCK BASS",
+   "raw": "0f4e332e4633200105025f320000154025003232000017202e01323200003213350f323200011a222701323293023d00030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Classic",
+    "gain": 78,
+    "volume": 51,
+    "bass": 46,
+    "middle": 70,
+    "treble": 51,
+    "isf": 32,
+    "gate_level": 5,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 21,
+     "tone": 64
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 23,
+     "depth": 32,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 19,
+     "tone": 15,
+     "ms": 659
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 26,
+     "mix": 34,
+     "tone": 39,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 86,
+   "name": "VINTAGE MOTOWN BASS",
+   "raw": "114e573a001e070000005f320000154025003232000817201d01323200003212000f323200021a4f2725323232003d00030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Flat",
+    "gain": 78,
+    "volume": 87,
+    "bass": 58,
+    "middle": 0,
+    "treble": 30,
+    "isf": 7,
+    "gate_level": 0,
+    "resonance": 95,
+    "presence": 50,
+    "gate": false,
+    "response": "LINEAR",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 21,
+     "tone": 64
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 23,
+     "depth": 32,
+     "width": 29
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 50
+    },
+    "reverb": {
+     "on": false,
+     "type": "Spring",
+     "decay": 26,
+     "mix": 79,
+     "tone": 39,
+     "drip": 37
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 87,
+   "name": "CLEAN POP BASS",
+   "raw": "103c513d2527000000015f320000154025003232000017201d00323200003212230f323200001a1b62253232c4013d00030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Modern",
+    "gain": 60,
+    "volume": 81,
+    "bass": 61,
+    "middle": 37,
+    "treble": 39,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 95,
+    "presence": 50,
+    "gate": false,
+    "response": "6550",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 21,
+     "tone": 64
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 23,
+     "depth": 32,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 452
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 26,
+     "mix": 27,
+     "tone": 98,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 88,
+   "name": "FUNK SLAP BASS",
+   "raw": "103c2f46133b450000025f32000d513a25003232010010141d01323200003212280f32320003000b00003232fe013d00030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Modern",
+    "gain": 60,
+    "volume": 47,
+    "bass": 70,
+    "middle": 19,
+    "treble": 59,
+    "isf": 69,
+    "gate_level": 0,
+    "resonance": 95,
+    "presence": 50,
+    "gate": false,
+    "response": "6L6",
+    "pre": {
+     "on": false,
+     "type": "Env Filter",
+     "gain": 81,
+     "peak": 58,
+     "mode": 37
+    },
+    "mod": {
+     "on": true,
+     "type": "Chorus",
+     "rate": 16,
+     "depth": 20,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 510
+    },
+    "reverb": {
+     "on": false,
+     "type": "Chamber",
+     "size": 0,
+     "mix": 11,
+     "tone": 0,
+     "wide": false
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 89,
+   "name": "PUNK BASS",
+   "raw": "0f3c512b434313011e015f320107173a42003232000010141d00323200003212280f32320001232624013232fe013d00030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Classic",
+    "gain": 60,
+    "volume": 81,
+    "bass": 43,
+    "middle": 67,
+    "treble": 67,
+    "isf": 19,
+    "gate_level": 30,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6550",
+    "pre": {
+     "on": true,
+     "type": "Rodent",
+     "dist": 23,
+     "level": 58,
+     "tone": 66
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 16,
+     "depth": 20,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 510
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 35,
+     "mix": 38,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 90,
+   "name": "HUGE FUZZ BASS",
+   "raw": "103c3f3c34325c0128025f320108132e43003232000010141d01323200003212280f32320001232624013232fe010400030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Modern",
+    "gain": 60,
+    "volume": 63,
+    "bass": 60,
+    "middle": 52,
+    "treble": 50,
+    "isf": 92,
+    "gate_level": 40,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6L6",
+    "pre": {
+     "on": true,
+     "type": "Pie Fuzz",
+     "fuzz": 19,
+     "level": 46,
+     "tone": 67
+    },
+    "mod": {
+     "on": false,
+     "type": "Chorus",
+     "rate": 16,
+     "depth": 20,
+     "wide": true
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 50,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 510
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 35,
+     "mix": 38,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 91,
+   "name": "INDIE/ALT BASS",
+   "raw": "103f2e41482e2f010a005f320104002e37003232000206462b01323200002912280f32320001002624013232fe010400030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Modern",
+    "gain": 63,
+    "volume": 46,
+    "bass": 65,
+    "middle": 72,
+    "treble": 46,
+    "isf": 47,
+    "gate_level": 10,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "LINEAR",
+    "pre": {
+     "on": true,
+     "type": "Blue Drive",
+     "gain": 0,
+     "level": 46,
+     "tone": 55
+    },
+    "mod": {
+     "on": false,
+     "type": "Eclipse Flanger",
+     "rate": 6,
+     "range": 70,
+     "color": 43
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 41,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 510
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 38,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 92,
+   "name": "SUBSONIC BASS",
+   "raw": "0f3f2e5205481e010a015f3200001f5437003232000508162400323200003d00150f3232000100262401323223010400030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Classic",
+    "gain": 63,
+    "volume": 46,
+    "bass": 82,
+    "middle": 5,
+    "treble": 72,
+    "isf": 30,
+    "gate_level": 10,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6550",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 31,
+     "tone": 84
+    },
+    "mod": {
+     "on": false,
+     "type": "Vibe",
+     "speed": 8,
+     "depth": 22,
+     "level": 36,
+     "mode": 0
+    },
+    "delay": {
+     "on": false,
+     "type": "Analog Delay",
+     "mix": 61,
+     "feedback": 0,
+     "tone": 15,
+     "ms": 291
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 38,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 93,
+   "name": "OCTFUZZ BASS",
+   "raw": "113f56233c27000122015f32010a64403700323201030b0e0901323201002912280f32320001002624013232fe010400030402000a01010000000000",
+   "settings": {
+    "voice": "Bass Flat",
+    "gain": 63,
+    "volume": 86,
+    "bass": 35,
+    "middle": 60,
+    "treble": 39,
+    "isf": 0,
+    "gate_level": 34,
+    "resonance": 95,
+    "presence": 50,
+    "gate": true,
+    "response": "6550",
+    "pre": {
+     "on": true,
+     "type": "Octave Fuzz",
+     "boost": 100,
+     "level": 64
+    },
+    "mod": {
+     "on": true,
+     "type": "Phaser",
+     "speed": 11,
+     "depth": 14,
+     "width": 9,
+     "res": 1
+    },
+    "delay": {
+     "on": true,
+     "type": "Analog Delay",
+     "mix": 41,
+     "feedback": 18,
+     "tone": 15,
+     "ms": 510
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 38,
+     "tone": 36,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "Bass 4x10",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 94,
+   "name": "AC DREADNAUGHT RHYTHM",
+   "raw": "0c2d423b1b222e0000003232000006323232323200082b0d3232323200010a000900323201011c112032323299000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 1",
+    "gain": 45,
+    "volume": 66,
+    "bass": 59,
+    "middle": 27,
+    "treble": 34,
+    "isf": 46,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 6,
+     "tone": 50
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 43,
+     "depth": 13,
+     "width": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 10,
+     "feedback": 0,
+     "pong": false,
+     "ms": 153
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 28,
+     "mix": 17,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 95,
+   "name": "AC FOLK FINGERPICK",
+   "raw": "0c2d423b1c41000000003232000b0632323232320008080d3232323200010a0009003232010100112032323299000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 1",
+    "gain": 45,
+    "volume": 66,
+    "bass": 59,
+    "middle": 28,
+    "treble": 65,
+    "isf": 0,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Compressor",
+     "sustain": 6
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 8,
+     "depth": 13,
+     "width": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 10,
+     "feedback": 0,
+     "pong": false,
+     "ms": 153
+    },
+    "reverb": {
+     "on": true,
+     "type": "Plate",
+     "size": 0,
+     "mix": 17,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 96,
+   "name": "AC PARLOUR TONE",
+   "raw": "0c2d421c3f0a17000000323200000632323232320008080d323232320101050009003232000100112032323299000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 1",
+    "gain": 45,
+    "volume": 66,
+    "bass": 28,
+    "middle": 63,
+    "treble": 10,
+    "isf": 23,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 6,
+     "tone": 50
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 8,
+     "depth": 13,
+     "width": 50
+    },
+    "delay": {
+     "on": true,
+     "type": "Digital Delay",
+     "mix": 5,
+     "feedback": 0,
+     "pong": false,
+     "ms": 153
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 17,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 97,
+   "name": "AC NASHVILLE STUDIO",
+   "raw": "0d2d42262c3c300000003232000006323232323200082b0d3232323200010a0009003232000100072032323299000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 2",
+    "gain": 45,
+    "volume": 66,
+    "bass": 38,
+    "middle": 44,
+    "treble": 60,
+    "isf": 48,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 6,
+     "tone": 50
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 43,
+     "depth": 13,
+     "width": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 10,
+     "feedback": 0,
+     "pong": false,
+     "ms": 153
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 7,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 98,
+   "name": "AC ROCKABILLY SLAP",
+   "raw": "0d2d421e26261a0000003232000008352f32323200060010003232320102071207003232000000080032323282000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 2",
+    "gain": 45,
+    "volume": 66,
+    "bass": 30,
+    "middle": 38,
+    "treble": 38,
+    "isf": 26,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": false,
+     "type": "Valve Boost",
+     "boost": 8,
+     "tone": 53
+    },
+    "mod": {
+     "on": false,
+     "type": "Bias Tremolo",
+     "speed": 0,
+     "depth": 16,
+     "width": 0
+    },
+    "delay": {
+     "on": true,
+     "type": "Tape Echo",
+     "mix": 7,
+     "feedback": 18,
+     "age": 0,
+     "ms": 130
+    },
+    "reverb": {
+     "on": false,
+     "type": "Hall",
+     "size": 0,
+     "mix": 8,
+     "tone": 0,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  },
+  {
+   "slot": 99,
+   "name": "ACOUSTIC AMP",
+   "raw": "0d2d423e1432040000003232010200052f323232000821243232323200010a0009003232000100072032323299000100030401000a01010000000000",
+   "settings": {
+    "voice": "Acoustic 2",
+    "gain": 45,
+    "volume": 66,
+    "bass": 62,
+    "middle": 20,
+    "treble": 50,
+    "isf": 4,
+    "gate_level": 0,
+    "resonance": 50,
+    "presence": 50,
+    "gate": false,
+    "response": "EL84",
+    "pre": {
+     "on": true,
+     "type": "TS Drive",
+     "drive": 0,
+     "level": 5,
+     "tone": 47
+    },
+    "mod": {
+     "on": false,
+     "type": "Opto Tremolo",
+     "speed": 33,
+     "depth": 36,
+     "width": 50
+    },
+    "delay": {
+     "on": false,
+     "type": "Digital Delay",
+     "mix": 10,
+     "feedback": 0,
+     "pong": false,
+     "ms": 153
+    },
+    "reverb": {
+     "on": false,
+     "type": "Plate",
+     "size": 0,
+     "mix": 7,
+     "tone": 32,
+     "wide": true
+    },
+    "cabrig": {
+     "cab": "DI + Room",
+     "mic": null,
+     "room_level": 10,
+     "room_size": "Medium",
+     "room_width": "Spaced"
+    }
+   }
+  }
+ ]
+}

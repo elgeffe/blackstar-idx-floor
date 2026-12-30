@@ -29,7 +29,7 @@ RULES = ("Only when the user asked to write to that slot. 'replacing' must be th
 
 def _write_schema(names, can_discard=True):
     slot, text = SLOT["properties"]["slot"], {"type": "string"}
-    kinds = {"slot": slot, "source": slot, "name": {"type": "string", "maxLength": 20}, "replacing": text, "path": text}
+    kinds = {"slot": slot, "source": slot, "name": {"type": "string", "maxLength": 21}, "replacing": text, "path": text}
     props = {n: kinds[n] for n in names}
     if can_discard:
         props["discard_capture"] = {"type": "boolean", "description": "Allow overwriting a patch that uses a NAM capture. Cannot be "
@@ -68,7 +68,7 @@ def handle(m):
     if m["method"] == "initialize":
         asked = m["params"].get("protocolVersion")
         return {"protocolVersion": asked if asked in VERSIONS else VERSIONS[-1], "capabilities": {"tools": {}},
-                "serverInfo": {"name": "idx-floor", "version": "0.4.0"}}
+                "serverInfo": {"name": "idx-floor", "version": "0.4.1"}}
     if m["method"] == "tools/list":
         return {"tools": [{"name": n, "description": d, "inputSchema": s} for n, (d, s, _) in TOOLS.items()]}
     if m["method"] == "tools/call":

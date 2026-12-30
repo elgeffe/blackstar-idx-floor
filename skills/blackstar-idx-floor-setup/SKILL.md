@@ -38,6 +38,7 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
    `python idx.py save 84 "NEW NAME" --replacing "AC SIM STUDIO"` stores the live sound. The old patch is backed up to `idx-floor-backups` in the user's home folder.
    `python idx.py restore FILE 84 --replacing "NEW NAME"` puts it back.
 6. Take a full `backup` before the first save of a session.
+7. To put a default patch back, use `restore` with `patches/default-fw1.2.2.json` (all 99 patches from a Floor One on firmware 1.2.2, apparently factory). It does not include global settings.
 
 If CabRig is in Global mode, the live cab settings differ from the ones stored in the patch, and changing the cab changes it for every patch. `set` warns when that happens and returns the previous values: tell the user, and offer to set them back.
 

@@ -89,6 +89,18 @@ python idx.py info
 
 Run `python idx.py` alone to see every command.
 
+## Default patches
+
+[default-fw1.2.2.json](skills/blackstar-idx-floor-setup/patches/default-fw1.2.2.json) holds all 99 patches read from an ID:X Floor One on firmware 1.2.2 before this tool saved anything to it. They appear to be the factory patches, but were not compared with a factory-reset unit. Global settings are not included.
+
+To put one back, for example slot 84, run this from the `scripts` folder:
+
+```
+python idx.py restore ../patches/default-fw1.2.2.json 84 --replacing "NAME THERE NOW"
+```
+
+This overwrites one slot at a time and backs up what was there first.
+
 ## Tests
 
 `python -m unittest discover tests` (no amp needed). The USB protocol is described in [usb-protocol.md](skills/blackstar-idx-floor-setup/references/usb-protocol.md).

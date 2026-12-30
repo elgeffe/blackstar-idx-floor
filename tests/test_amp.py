@@ -1,3 +1,4 @@
+import json
 import pathlib
 import sys
 import tempfile
@@ -104,6 +105,16 @@ class AmpTest(unittest.TestCase):
             self.assertEqual(slots[8], ["RENAMED", nam])
             self.amp.copy(5, 8, "GONE", "RENAMED", discard_capture=True, folder=tmp)
             self.assertEqual(slots[8], ["GONE", [9] * 60])
+
+    def test_default_patches_restore(self):
+        path = pathlib.Path(amp.__file__).parent.parent / "patches" / "default-fw1.2.2.json"
+        rows = json.loads(path.read_text())["patches"]
+        self.assertEqual([p["slot"] for p in rows], list(range(1, 100)))
+        with tempfile.TemporaryDirectory() as tmp:
+            for p in rows:
+                self.assertEqual(amp.decode(list(bytes.fromhex(p["raw"]))), p["settings"])
+                self.amp.restore(path, p["slot"], "OLD", folder=tmp)
+                self.assertEqual(self.dev.slots[p["slot"]], [p["name"], list(bytes.fromhex(p["raw"]))])
 
     def test_warns_when_global_cabrig_changes(self):
         self.assertNotIn("warning", self.amp.set({"treble": 10}))

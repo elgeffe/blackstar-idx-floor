@@ -273,8 +273,8 @@ class Amp:
 
     def _check(self, slot, name, replacing):
         slot = _num(slot, 1, 99, "slot")
-        if not isinstance(name, str) or not 1 <= len(name) <= 20 or not all(" " <= c <= "~" for c in name):
-            raise ValueError("name must be 1-20 plain characters")
+        if not isinstance(name, str) or not 1 <= len(name) <= 21 or not all(" " <= c <= "~" for c in name):
+            raise ValueError("name must be 1-21 plain characters")
         old = self.patch(slot)
         if replacing != old[0]:
             raise ValueError(f"slot {slot} holds {old[0]!r}, not {replacing!r}; pass its current name to confirm overwriting it")
