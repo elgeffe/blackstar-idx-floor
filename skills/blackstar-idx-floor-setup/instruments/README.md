@@ -14,7 +14,7 @@ Use lowercase letters, numbers and hyphens for folder and file names. A sound is
 
 ## metadata.json
 
-Use the instrument's full name for `name` and the folder. `name`, `make`, `model`, `kind` and `bank` are required. The rest helps choose captures and starting points: series, variant, years, body, strings, tuning, scale, pickups, controls and tips. Use `null` for anything not confirmed on the actual instrument, rather than guessing. `source` links to where the specifications came from.
+Use the instrument's full name for `name` and the folder. `name`, `make`, `model`, `kind` and `bank` are required. The rest helps choose captures and starting points: series, variant, year, country, body, neck, strings, tuning, scale, pickups, controls and tips. Use `null` for anything not confirmed on the actual instrument, rather than guessing. `source` links to where the specifications came from.
 
 ## A sound file
 
