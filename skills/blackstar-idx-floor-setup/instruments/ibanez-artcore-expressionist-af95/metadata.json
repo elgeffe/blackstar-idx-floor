@@ -14,7 +14,7 @@
  "scale_mm": 628,
  "pickups": "Two Super 58 humbuckers (neck and bridge)",
  "controls": "3-way pickup switch, volume and tone for each pickup",
- "bank": ["warm-jazz", "bright-clean"],
+ "bank": ["warm-jazz", "bright-clean", "blues-breakup"],
  "tips": [
   "Boomy low end is common: start with bass around 40",
   "If a note howls at playing volume, mute the strings and turn bass down"
