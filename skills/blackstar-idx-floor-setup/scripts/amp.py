@@ -280,7 +280,49 @@ class Amp:
             raise ValueError(f"slot {slot} holds {old[0]!r}, not {replacing!r}; pass its current name to confirm overwriting it")
         return slot, old
 
-    def _store(self, slot, name, values, replacing, discard_capture, folder, want=None):
+    def _store(self, slot, *args):
+        """Overwrite one slot, keeping unsaved live changes. The amp reloads a slot that is written while it is loaded."""
+        slot = _num(slot, 1, 99, "slot")
+        old, before, cab = self.patch(slot)[1], self.live(), self._global_cabrig()
+        try:
+            out = self._overwrite(slot, *args)
+        except RuntimeError as e:
+            note = self._keep_live(slot, before, old, cab)
+            raise RuntimeError(f"{e}. {json.dumps(note)}" if note else str(e)) from None
+        return {**out, **self._keep_live(slot, before, old, cab)}
+
+    def _keep_live(self, slot, before, old, cab):
+        """Put back live changes that a reload dropped. A live sound that was just the old patch follows the new one."""
+        after = self.live()
+        end = 60 if before[0] == CAPTURE else 55
+        if after[:end] == before[:end]:
+            return {}
+        # After a reload the live cab equals the stored one, unless CabRig is in Global mode. Then it is not a patch change.
+        cab_is_global = after[50:55] != self.patch(slot)[1][50:55]
+        if before[:50] == old[:50] and (cab_is_global or before[50:end] == old[50:end]):
+            return {"live_sound": "this slot is loaded, so the amp now plays the new patch"}
+        if before[0] != CAPTURE or before[50:] == after[50:]:  # a capture cannot be made live again by its ID
+            for _ in range(3):
+                for i in range(50 if before[0] == CAPTURE else 55):
+                    if after[i] != before[i]:
+                        self.d.write([3, i, 0, 1, before[i]])
+                        time.sleep(0.02)
+                    if i == 0:  # changing voice can change the cab
+                        time.sleep(0.15)
+                        after = self.live()
+                time.sleep(0.15)
+                # In Global mode, live cab writes also change the global cab. Undoing that leaves the live cab alone.
+                for i, (now, was) in enumerate(zip(self._global_cabrig(), cab)):
+                    if now != was:
+                        self.d.write([8, 36 + i, 0, 1, was])
+                        time.sleep(0.05)
+                after = self.live()
+                if after[:end] == before[:end] and self._global_cabrig() == cab:
+                    return {"live_sound": "the amp reloaded this slot; your unsaved changes were put back"}
+        return {"warning": "the amp reloaded this slot and unsaved live changes were lost; live_sound_before has the old settings",
+                "live_sound_before": decode(before, stored=False)}
+
+    def _overwrite(self, slot, name, values, replacing, discard_capture, folder, want=None):
         """Overwrite one slot. `replacing` must be the name of the patch there now.
 
         With the capture voice, the amp ignores the capture ID it is given. It attaches the last capture sent over USB

@@ -16,7 +16,7 @@ Header is `<opcode> <id> <x> <count>`, then values. Bytes past the count are lef
 | Set live value | `03 <id> 00 <n> <n values>` | read state again to confirm |
 
 Slot is 1-99. The name in the state reply is whichever name was read last, not always the current patch.
-The two store commands act at once and separately, and overwrite without asking. They do not change the live sound.
+The two store commands act at once and separately, and overwrite without asking. Writing the settings of the slot that is currently loaded makes the unit reload it, dropping unsaved live changes. Writing any other slot leaves the live sound alone.
 In the live state, ids 50-54 follow the global CabRig when Global mode is on, and ids 55-59 read `0 0 0 100 100` where stored patches hold zeros. Meaning unknown.
 
 ## Value ids (same in live state and patches; 0-100 unless noted)
@@ -51,7 +51,7 @@ While Architect sends a model the unit answers `10 02` (start), `10 03` for each
 
 ## Global CabRig
 
-Globals (`08`) ids 36-40 hold cab, mic, room level, size and width for the amp voices. Write with `08 <id> 00 01 <value>`. In Global mode, writing live ids 50-54 with an amp voice changes these too.
+Globals (`08`) ids 36-40 hold cab, mic, room level, size and width for the amp voices. Write with `08 <id> 00 01 <value>`. In Global mode, writing live ids 50-54 with an amp voice changes these too. Writing the old global value back does not change the live cab, so the two can differ. Changing voice can also change the live cab without changing the global one.
 
 ## Credit
 

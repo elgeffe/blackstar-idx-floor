@@ -1,7 +1,7 @@
 {
   "name": "blackstar-idx-floor-setup",
   "description": "Blackstar ID:X Floor One and Artist FR Special reference, plus live USB control of the ID:X Floor.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "license": "MIT",
   "author": {
     "name": "elgeffe"
