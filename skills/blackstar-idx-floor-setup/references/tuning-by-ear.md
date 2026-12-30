@@ -23,7 +23,7 @@ A method for a player and an agent to tune one sound together. The player turns 
 
 Give every new sound a modulation, a delay and a reverb that suit it, even if the player did not ask. The patch stores effects that are off, so the player can switch them on from the amp at any time.
 
-1. Set the type and parameters of all three with `"on": false`. Keep the mix and depth modest.
+1. Set the type and parameters of all three with `"on": false`. Keep the mix and depth modest. Reverb can stay on, low, when it is part of the sound, as with a spring reverb on a Fender amp.
 2. Tell the player what each one is, its settings, and which to turn down if it is too much.
 3. Let the player try them one at a time, and leave them on or off as they like.
 4. Before saving, check which are on, because the patch stores that too.
