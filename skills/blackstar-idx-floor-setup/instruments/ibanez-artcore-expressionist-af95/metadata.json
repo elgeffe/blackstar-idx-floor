@@ -1,0 +1,23 @@
+{
+ "name": "Ibanez Artcore Expressionist AF95",
+ "make": "Ibanez",
+ "series": "Artcore Expressionist",
+ "model": "AF95",
+ "variant": "AF95-BS (Brown Sunburst)",
+ "year": 2023,
+ "made_in": "Indonesia",
+ "kind": "guitar",
+ "body": "Full hollow, single cutaway, f-holes, laminated spruce top, linden back and sides",
+ "strings": {"count": 6, "set": "Thomastik-Infeld Jazz Swing JS111", "type": "flatwound", "gauge": ".011-.047"},
+ "tuning": "E standard",
+ "neck": "Set-in, nyatoh/maple, Macassar ebony fingerboard, 20 frets",
+ "scale_mm": 628,
+ "pickups": "Two Super 58 humbuckers (neck and bridge)",
+ "controls": "3-way pickup switch, volume and tone for each pickup",
+ "bank": ["warm-jazz", "bright-clean"],
+ "tips": [
+  "Boomy low end is common: start with bass around 40",
+  "If a note howls at playing volume, mute the strings and turn bass down"
+ ],
+ "source": "https://ibanez.fandom.com/wiki/AF95"
+}

@@ -17,7 +17,7 @@ You (any AI agent with these tools or a shell) can read and change a connected I
 Needs Python 3 (use `python3` on macOS and Linux). Tested on an ID:X Floor with firmware 1.2.2 on Windows; see the README for macOS and Linux status.
 If Linux reports no permission, the user needs the udev rule from the README.
 
-Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `copy_patch`, `rename_patch`, `restore_patch`, `list_captures`, `backup_patches`, `list_options`, `listen`). Otherwise run the same thing from this skill's `scripts/` folder:
+Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `copy_patch`, `rename_patch`, `restore_patch`, `list_captures`, `backup_patches`, `list_options`, `list_sounds`, `apply_sound`, `listen`). Otherwise run the same thing from this skill's `scripts/` folder:
 
 ```
 python idx.py info                 # live sound
@@ -43,6 +43,13 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 8. To put a default patch back, use `restore` with `patches/default-fw1.2.2.json` (all 99 patches from a Floor One on firmware 1.2.2, apparently factory). It does not include global settings.
 
 **Tuning together:** when the player wants to adjust the knobs themselves, is unsure what they hear, or is building a sound from scratch, follow `references/tuning-by-ear.md` one step at a time. It also covers making a repeatable test line for each instrument and sound.
+
+**Instrument library:** `instruments/` holds tuned sounds per instrument, one file each. Check it (`list_sounds`, or `python idx.py sounds`) before building a sound from scratch. To use one:
+1. If it has a capture, the user loads that exact version in Architect.
+2. Run `apply_sound` (`python idx.py apply ibanez-artcore-expressionist-af95/warm-jazz`). A refused volume rise needs the user's go-ahead, as above.
+3. Have the user play its test line with its `instrument_settings`, then save as usual, passing the capture's `model_id`.
+
+After saving or retuning a sound, offer to update its file. `instruments/README.md` describes the format.
 
 **Listening** (`listen`, or `analyze FILE.wav` for a recording made elsewhere)
 - **Never start a recording unless the user asks you to start it.** One request covers one recording, not later takes. After changing a setting, say what to play and ask them to tell you when to start. Never leave a recording waiting in the background.

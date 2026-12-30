@@ -76,6 +76,7 @@ sudo udevadm control --reload
 - Never overwrites a patch unless you name the one being replaced, and backs it up first
 - Listens to the amp over USB while you play, and measures loudness, tone balance, dynamics and clipping
 - Guides you through [tuning a sound by ear](skills/blackstar-idx-floor-setup/references/tuning-by-ear.md), one knob at a time, with a test line made for your instrument and sound
+- Keeps an [instrument library](skills/blackstar-idx-floor-setup/instruments/README.md): tuned sounds for specific instruments, one file each
 - Shows which patches use a TONE3000/NAM capture, and changes their tone live
 
 **Capture limits.** Architect is still needed to pick a capture and send it to the unit. The unit only attaches a capture to a patch if it was the last one sent since power-on, so capture patches cannot be freely copied or restored from a backup. The tool checks this and puts the old patch back if the wrong capture lands.

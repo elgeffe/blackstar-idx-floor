@@ -5,6 +5,7 @@ import sys
 import amp
 import audio
 import idx
+import library
 
 OBJ = {"type": "object", "properties": {}}
 SLOT = {"type": "object", "properties": {"slot": {"type": "integer", "minimum": 1, "maximum": 99}}, "required": ["slot"]}
@@ -66,8 +67,16 @@ TOOLS = {
                "user to play BEFORE calling: it waits up to 30 seconds for sound. Nothing is kept. Windows only.",
                {"type": "object", "properties": {"seconds": {"type": "integer", "minimum": 3, "maximum": 20}}},
                lambda x, a: audio.listen(x, min(a.get("seconds", 12), 20))),
-    "list_options": ("List valid voices, effects, parameters, cabs and mics.", OBJ, None),
+    "list_options": ("List valid voices, effects, parameters, cabs and mics.", OBJ, lambda x, a: idx.options()),
+    "list_sounds": ("List the instrument library: tuned sounds for specific instruments. Give 'sound' to read one in full, with its "
+                    "capture, settings and test line.", {"type": "object", "properties": {"sound": TEXT}},
+                    lambda x, a: library.sound(a["sound"]) if a.get("sound") else library.sounds()),
+    "apply_sound": ("Put a library sound's settings on the live sound; stored patches are not touched. If it uses a capture, the user "
+                    "must load that capture in Architect first. Gain/volume rises over 20 need force.",
+                    {"type": "object", "properties": {"sound": TEXT, "force": SWITCH}, "required": ["sound"]},
+                    lambda x, a: library.apply(x, a["sound"], a.get("force", False))),
 }
+NO_AMP = {"list_options", "list_sounds"}
 
 
 VERSIONS = ("2024-11-05", "2025-03-26", "2025-06-18")
@@ -77,14 +86,15 @@ def handle(m):
     if m["method"] == "initialize":
         asked = m["params"].get("protocolVersion")
         return {"protocolVersion": asked if asked in VERSIONS else VERSIONS[-1], "capabilities": {"tools": {}},
-                "serverInfo": {"name": "idx-floor", "version": "0.5.4"}}
+                "serverInfo": {"name": "idx-floor", "version": "0.6.0"}}
     if m["method"] == "tools/list":
         return {"tools": [{"name": n, "description": d, "inputSchema": s} for n, (d, s, _) in TOOLS.items()]}
     if m["method"] == "tools/call":
         try:
-            fn, args = TOOLS[m["params"]["name"]][2], m["params"].get("arguments") or {}
-            if fn is None:
-                res = idx.options()
+            name, args = m["params"]["name"], m["params"].get("arguments") or {}
+            fn = TOOLS[name][2]
+            if name in NO_AMP:
+                res = fn(None, args)
             else:
                 with amp.Amp() as x:
                     res = fn(x, args)
