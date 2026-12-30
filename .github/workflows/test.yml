@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -v tests
-      - name: MCP launcher starts the way Claude starts it
+      - name: MCP launcher starts the way MCP clients start it
         shell: bash
         run: |
           npm install --silent --no-save --prefix "$RUNNER_TEMP/n" cross-spawn@7

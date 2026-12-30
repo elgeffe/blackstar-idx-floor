@@ -1,19 +1,54 @@
-# Blackstar ID:X Floor for Claude
+# Blackstar ID:X Floor control for AI agents
 
-A Claude plugin that lets Claude read and change the sound on a USB-connected Blackstar ID:X Floor, instead of clicking around in Architect. It also includes a reference skill for the ID:X Floor One and Artist FR Special.
+Lets an AI agent read and change the sound on a USB-connected Blackstar ID:X Floor, instead of clicking around in Architect. It works with Claude, Codex, Gemini CLI and other tools that support MCP servers, or from a plain terminal with no AI at all. It also includes a reference guide for the ID:X Floor One and Artist FR Special.
 
 Ask for things like "make this patch tighter for metal", "what's in slot 4?" or "back up my patches".
 
 ## Install
 
-In Claude Code:
+You need Python 3.9 or newer (no extra packages) and an ID:X Floor connected by USB. No account is needed for the tool itself.
+
+**Claude Code** (plugin, includes the guide)
 
 ```
 /plugin marketplace add elgeffe/blackstar-idx-floor
 /plugin install blackstar-idx-floor-setup@blackstar-idx-floor
 ```
 
-You need Python 3.9 or newer (no extra packages) and an ID:X Floor connected by USB.
+**Everything else:** download the repo first.
+
+```
+git clone https://github.com/elgeffe/blackstar-idx-floor
+```
+
+Then register the MCP server, using the full path to `skills/blackstar-idx-floor-setup/scripts/mcp_server.py`. On macOS and Linux write `python3` instead of `python`.
+
+Codex:
+
+```
+codex mcp add idx-floor -- python /full/path/to/mcp_server.py
+```
+
+Gemini CLI:
+
+```
+gemini mcp add idx-floor python /full/path/to/mcp_server.py
+```
+
+Other MCP clients usually take this in their settings file:
+
+```json
+{
+  "mcpServers": {
+    "idx-floor": {
+      "command": "python",
+      "args": ["/full/path/to/mcp_server.py"]
+    }
+  }
+}
+```
+
+Agents without MCP can run the terminal commands below. Point them at [AGENTS.md](AGENTS.md), which leads to the guide.
 
 | System | Status |
 |---|---|
@@ -35,22 +70,24 @@ sudo udevadm control --reload
 ## What it does
 
 - Reads the live sound and all 99 stored patches
-- Switches patches and backs them all up to a file
+- Switches, renames, copies, saves and restores patches, and backs them all up to a file
 - Changes voice, EQ, gate, effects, delay time and CabRig live, then reads back to confirm
 - Refuses invalid values, and gain or volume rises over 20 unless forced
-- Saves the live sound to a slot. You must name the patch being replaced, and it is backed up first
-- Restores patches from a backup
+- Never overwrites a patch unless you name the one being replaced, and backs it up first
+- Shows which patches use a TONE3000/NAM capture, and changes their tone live
 
-It does not touch Master or firmware, and cannot choose or save TONE3000/NAM captures.
+**Capture limits.** Architect is still needed to pick a capture and send it to the unit. The unit only attaches a capture to a patch if it was the last one sent since power-on, so capture patches cannot be freely copied or restored from a backup. The tool checks this and puts the old patch back if the wrong capture lands.
 
-## Use without Claude
+It does not touch Master or firmware.
+
+## Use from a terminal
 
 ```
 cd skills/blackstar-idx-floor-setup/scripts
 python idx.py info
 ```
 
-Use `python3` on macOS and Linux. Run `python idx.py` alone to see every command.
+Run `python idx.py` alone to see every command.
 
 ## Tests
 

@@ -23,7 +23,7 @@ In the live state, ids 50-54 follow the global CabRig when Global mode is on, an
 
 | id | Setting | id | Setting |
 |---|---|---|---|
-| 0 | Voice 0-17; 127 is probably a NAM capture | 12, 13 | Pre FX on, type |
+| 0 | Voice 0-17; 127 is a NAM capture | 12, 13 | Pre FX on, type |
 | 1 | Gain | 14-19 | Pre FX params 1-6 |
 | 2 | Volume | 20, 21 | Mod on, type |
 | 3, 4, 5 | Bass, Middle, Treble | 22-27 | Mod params |
@@ -39,6 +39,19 @@ Type, voice and cab names are in `scripts/amp.py`, in firmware order.
 **Confidence.** Reads, loading, and writes to a sample of settings in each block were confirmed by read-back on the unit.
 The meaning of each id comes from comparing 99 patches with the name tables in Architect, not from checking every one on the amp's screen.
 On/off knobs (Wide, Pong) sometimes hold leftover values above 1; these are shown as on, which is an assumption.
+
+## NAM captures
+
+With voice 127, stored ids 50-59 hold a capture reference instead of cab settings: `01 00`, then the TONE3000 model ID (32-bit, low byte first), then zeros.
+After loading such a patch the live state shows the same bytes. Straight after Architect sends a capture, the live bytes still hold old cab settings.
+
+When storing (`02 13`) with voice 127, the unit **ignores** ids 50-59. It writes the ID of the last model sent over USB since power-on, or all zeros if there was none. Loading a patch does not change that.
+
+While Architect sends a model the unit answers `10 02` (start), `10 03` for each of about 125 packets, and `10 05` (end). The sending side has not been worked out.
+
+## Global CabRig
+
+Globals (`08`) ids 36-40 hold cab, mic, room level, size and width for the amp voices. Write with `08 <id> 00 01 <value>`. In Global mode, writing live ids 50-54 with an amp voice changes these too.
 
 ## Credit
 

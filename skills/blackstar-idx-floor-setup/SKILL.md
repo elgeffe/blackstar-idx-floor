@@ -1,6 +1,6 @@
 ---
 name: blackstar-idx-floor-setup
-description: "Blackstar ID:X Floor One amp modeller paired with Artist FR Special (100W) FRFR active cabinet — covers setup, tone-dialling, effects, CabRig configuration, TONE3000 / NAM A2 captures, MIDI control, USB recording, patch management, and Architect software. Trigger whenever the user mentions Blackstar, ID:X Floor, Artist FR, CabRig, ISF, Ampton voices, TONE3000 or NAM captures on their modeller, FRFR cabinet, Architect software, saving/recalling patches, factory reset, noise gate, connecting a modeller to an FRFR cab, XLR routing, USB audio recording, MIDI program/control change, or firmware updates, or asks Claude to read, change, dial in, save or back up sounds on the connected unit. Also trigger on casual references like \"my Blackstar floor unit\", \"my FRFR cab\", or \"how do I connect my modeller to my cab\"."
+description: "Blackstar ID:X Floor One amp modeller paired with Artist FR Special (100W) FRFR active cabinet — covers setup, tone-dialling, effects, CabRig configuration, TONE3000 / NAM A2 captures, MIDI control, USB recording, patch management, and Architect software. Trigger whenever the user mentions Blackstar, ID:X Floor, Artist FR, CabRig, ISF, Ampton voices, TONE3000 or NAM captures on their modeller, FRFR cabinet, Architect software, saving/recalling patches, factory reset, noise gate, connecting a modeller to an FRFR cab, XLR routing, USB audio recording, MIDI program/control change, or firmware updates, or asks to read, change, dial in, save or back up sounds on the connected unit. Also trigger on casual references like \"my Blackstar floor unit\", \"my FRFR cab\", or \"how do I connect my modeller to my cab\"."
 ---
 
 # Blackstar ID:X Floor One & Artist FR Special — Complete Reference Skill
@@ -13,11 +13,11 @@ This skill contains condensed, accurate reference knowledge for the **Blackstar 
 
 ## Live Control Over USB (use this before Architect)
 
-Claude can read and change a connected ID:X Floor directly. Do not drive Architect's window by clicking. Architect can stay open.
+You (any AI agent with these tools or a shell) can read and change a connected ID:X Floor directly. Do not drive Architect's window by clicking. Architect can stay open.
 Needs Python 3 (use `python3` on macOS and Linux). Tested on an ID:X Floor with firmware 1.2.2 on Windows; see the README for macOS and Linux status.
 If Linux reports no permission, the user needs the udev rule from the README.
 
-Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `restore_patch`, `backup_patches`, `list_options`). Otherwise run the same thing from this skill's `scripts/` folder:
+Use the `idx-floor` MCP tools if present (`get_state`, `list_patches`, `read_patch`, `load_patch`, `set_sound`, `save_patch`, `copy_patch`, `rename_patch`, `restore_patch`, `list_captures`, `backup_patches`, `list_options`). Otherwise run the same thing from this skill's `scripts/` folder:
 
 ```
 python idx.py info                 # live sound
@@ -32,15 +32,24 @@ python idx.py set '{"voice":"Plexi","gain":60,"reverb":{"on":true,"type":"Plate"
 **Working method for tone requests**
 1. Read the live state first, and tell the user if loading a patch would discard unsaved edits.
 2. Change a few things at a time. Send only the settings that change. Values are 0-100.
-3. Check `verified` is true in the reply, then ask how it sounds. Claude cannot hear the amp.
+3. Check `verified` is true in the reply, then ask how it sounds. You cannot hear the amp.
 4. Gain or volume rises over 20 are refused. Only use force after the user confirms their speaker or headphone level is safe.
 5. `set` changes are live only until saved. Save only when the user asks, and only to a slot they agreed to: tell them the name of the patch it will replace first.
    `python idx.py save 84 "NEW NAME" --replacing "AC SIM STUDIO"` stores the live sound. The old patch is backed up to `idx-floor-backups` in the user's home folder.
    `python idx.py restore FILE 84 --replacing "NEW NAME"` puts it back.
 6. Take a full `backup` before the first save of a session.
 
-If CabRig is in Global mode, the live cab settings differ from the ones stored in the patch. That is expected.
-Not controllable here: Master, firmware, CabRig Global/Patch mode, tuner, choosing or saving NAM captures. Voice `NAM capture (probable)` means one seems to be loaded: warn the user before loading a patch or changing voice, because an unsaved capture could be lost. Protocol details: `references/usb-protocol.md`.
+If CabRig is in Global mode, the live cab settings differ from the ones stored in the patch, and changing the cab changes it for every patch. `set` warns when that happens and returns the previous values: tell the user, and offer to set them back.
+
+**TONE3000 / NAM captures** (tested on *firmware 1.2.2*)
+- `python idx.py captures` lists the capture IDs in use and their slots. Names are only visible in Architect.
+- Patches with a capture can be loaded, renamed, and changed live (tone, EQ, effects). CabRig does not apply.
+- New captures come from Architect: the user signs in, picks one and loads it.
+- The amp only attaches a capture to a patch if Architect sent it since power-on, and always the last one sent. `save` is meant for right after loading a capture in Architect. If the wrong capture or none is attached, it puts the old patch back and reports an error.
+- So a stored capture patch cannot be copied, or restored from a backup, unless its capture was the last one sent. Overwriting one is refused without `--discard-capture`: ask first, it cannot be undone.
+- To change a stored capture patch for good: load it, `set` the changes, then ask the user to save with Manual + Shift. Check the result, because this has not been tested.
+- If the live capture is not saved in any patch, warn before loading another patch or changing voice.
+Not controllable here: Master, firmware, CabRig Global/Patch mode, tuner, downloading or sending NAM captures. Protocol details: `references/usb-protocol.md`.
 
 ---
 

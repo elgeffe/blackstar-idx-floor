@@ -27,7 +27,7 @@ REV = {"Hall": "size mix tone wide", "Plate": "size mix tone wide", "Spring": "d
 BLOCKS = {"pre": (12, PRE), "mod": (20, MOD), "delay": (28, DLY), "reverb": (36, REV)}
 CABS = ["DI", "HT 40 1x12", "St. James 1x12", "Artisan 30 2x12", "St. James 2x12", "Artisan 4x12A", "Series One Pro 4x12"]
 CABS_BY_FAMILY = {"amp": CABS, "acoustic": ["DI", "DI + Room"], "bass": ["DI", "Bass 2x10", "Bass 4x10"]}
-CAPTURE = 127  # seen with every tone control at 50; most likely a TONE3000/NAM capture
+CAPTURE = 127  # voice number meaning "use a TONE3000/NAM capture"
 MICS = ["In The Room", "Dynamic 57", "Condenser 67", "Ribbon 121"]
 AMP = {"gain": 1, "volume": 2, "bass": 3, "middle": 4, "treble": 5, "isf": 6, "gate_level": 8,
        "resonance": 10, "presence": 11}
@@ -76,10 +76,21 @@ def _name(options, i):
     return options[i] if i < len(options) else f"unknown ({i})"
 
 
-def decode(v):
-    """60 raw values -> readable settings."""
+def capture_id(v):
+    """The model ID a stored patch points to (0 = none attached), or None for a built-in voice."""
+    return int.from_bytes(bytes(v[52:56]), "little") if v[0] == CAPTURE else None
+
+
+def _cabrig(v, fam):
+    return {"cab": _name(CABS_BY_FAMILY[fam], v[0]), "mic": _name(MICS, v[1]) if fam == "amp" else None,
+            "room_level": v[2], "room_size": _name(["Small", "Medium", "Large"], v[3]),
+            "room_width": _name(["Close", "Spaced", "Wide"], v[4])}
+
+
+def decode(v, stored=True):
+    """60 raw values -> readable settings. Pass stored=False for the live sound."""
     voice = v[0]
-    out = {"voice": "NAM capture (probable)" if voice == CAPTURE else _name(VOICES, voice), **{k: v[i] for k, i in AMP.items()}, "gate": bool(v[7]),
+    out = {"voice": "NAM capture" if voice == CAPTURE else _name(VOICES, voice), **{k: v[i] for k, i in AMP.items()}, "gate": bool(v[7]),
            "response": _name(_responses(voice), v[9])}
     for b, (base, types) in BLOCKS.items():
         t = _name(types, v[base + 1])
@@ -89,11 +100,11 @@ def decode(v):
                 block[p] = bool(v[base + 2 + i]) if (b, p) in SWITCH else v[base + 2 + i]
         out[b] = block
     out["delay"]["ms"] = v[44] | v[45] << 8
-    fam = _family(voice)
-    out["cabrig"] = {"cab": _name(CABS_BY_FAMILY[fam], v[50]),
-                     "mic": _name(MICS, v[51]) if fam == "amp" else None,
-                     "room_level": v[52], "room_size": _name(["Small", "Medium", "Large"], v[53]),
-                     "room_width": _name(["Close", "Spaced", "Wide"], v[54])}
+    if voice == CAPTURE:
+        out["capture_id"] = capture_id(v) if stored else None
+        out["cabrig"] = None  # the cab is part of the capture
+    else:
+        out["cabrig"] = _cabrig(v[50:55], _family(voice))
     return out
 
 
@@ -129,7 +140,9 @@ def encode(settings, live):
             rest.append((base + 2 + names.index(k), [val]))
         if on is not None:
             rest.append((base, [_bool(on, f"{b} on")]))
-    c = dict(s.pop("cabrig", {}))
+    c = dict(s.pop("cabrig", None) or {})
+    if c and voice == CAPTURE:
+        raise ValueError("a NAM capture includes its own cab, so CabRig settings do not apply")
     if "cab" in c:
         rest.append((50, [_pick(CABS_BY_FAMILY[_family(voice)], c.pop("cab"), "cab")]))
     if c.get("mic", "") is None:
@@ -175,7 +188,30 @@ class Amp:
 
     def info(self):
         fw, v = self._hello()
-        return {"firmware": fw, "live": decode(v)}
+        out = {"firmware": fw, "live": decode(v, stored=False)}
+        if v[0] == CAPTURE:
+            out["live"]["capture_id"] = self._live_capture(v) or "not one saved in a patch"
+        return out
+
+    def _live_capture(self, live):
+        """ID of the live capture if it came from a stored patch. Otherwise those bytes hold old cab settings."""
+        i = capture_id(live)
+        return i if i and i in self.captures() else None
+
+    def _global_cabrig(self):
+        g = self.d.request(HELLO, [8, 0, 0, 42])
+        while self.d.read(0.05):
+            pass
+        return list(g[4 + 36:4 + 41])
+
+    def captures(self):
+        """Capture IDs used by stored patches -> the slots using them."""
+        out = {}
+        for s in range(1, 100):
+            i = capture_id(self.patch(s)[1])
+            if i is not None:
+                out.setdefault(i, []).append(s)
+        return out
 
     def patch(self, slot):
         slot = _num(slot, 1, 99, "slot")
@@ -197,6 +233,7 @@ class Amp:
         """Change the live sound only. Stored patches are not touched; see save()."""
         before = self.live()
         writes = encode(settings, before)
+        cab = self._global_cabrig() if settings.get("cabrig") else None
         for i, val in writes:
             if i in (1, 2) and val[0] - before[i] > MAX_JUMP and not force:
                 raise ValueError(f"{'gain' if i == 1 else 'volume'} would jump {before[i]} -> {val[0]}; "
@@ -207,7 +244,11 @@ class Amp:
         time.sleep(0.15)
         after = self.live()
         bad = [i for i, val in writes if after[i:i + len(val)] != val]
-        return {"verified": not bad, "mismatched_ids": bad, "live": decode(after)}
+        out = {"verified": not bad, "mismatched_ids": bad, "live": decode(after, stored=False)}
+        if cab and self._global_cabrig() != cab:
+            out["warning"] = "this also changed the global CabRig, which affects every patch in Global mode"
+            out["previous_global_cabrig"] = _cabrig(cab, "amp")
+        return out
 
     def backup(self, slots=range(1, 100), folder=None):
         folder = pathlib.Path(folder or BACKUPS)
@@ -223,37 +264,83 @@ class Amp:
         path.write_text(json.dumps({"device": "ID:X Floor", "patches": rows}, indent=1))
         return str(path)
 
-    def _store(self, slot, name, values, replacing, folder):
-        """Overwrite one slot. `replacing` must be the name of the patch there now."""
+    def _write(self, slot, name, values):
+        self.d.write([2, 0x12, slot, 21, *name.encode("latin1").ljust(21, b"\0")])
+        time.sleep(0.3)
+        self.d.write([2, 0x13, slot, 60, *values])
+        time.sleep(0.6)
+        return self.patch(slot)
+
+    def _check(self, slot, name, replacing):
         slot = _num(slot, 1, 99, "slot")
         if not isinstance(name, str) or not 1 <= len(name) <= 20 or not all(" " <= c <= "~" for c in name):
             raise ValueError("name must be 1-20 plain characters")
+        old = self.patch(slot)
+        if replacing != old[0]:
+            raise ValueError(f"slot {slot} holds {old[0]!r}, not {replacing!r}; pass its current name to confirm overwriting it")
+        return slot, old
+
+    def _store(self, slot, name, values, replacing, discard_capture, folder, want=None):
+        """Overwrite one slot. `replacing` must be the name of the patch there now.
+
+        With the capture voice, the amp ignores the capture ID it is given. It attaches the last capture sent over USB
+        since power-on, or none. `want` is the ID that must end up in the slot; None accepts whichever was sent last.
+        """
+        slot, (old_name, old) = self._check(slot, name, replacing)
         if len(values) != 60 or not all(0 <= x <= 255 for x in values):
             raise ValueError("a patch must have 60 values")
-        old = self.patch(slot)[0]
-        if replacing != old:
-            raise ValueError(f"slot {slot} holds {old!r}, not {replacing!r}; pass its current name to confirm overwriting it")
+        uses = values[0] == CAPTURE
+        if capture_id(old):
+            if uses:
+                raise ValueError(f"slot {slot} already uses a NAM capture; saving another over it could not be undone. "
+                                 "Use Manual + Shift or Architect, or choose a different slot")
+            if not discard_capture:
+                raise ValueError(f"slot {slot} uses NAM capture {capture_id(old)}, which cannot be put back from a backup; "
+                                 "set discard_capture only if the user agrees to lose that patch")
         backup = self.backup([slot], folder)
-        self.d.write([2, 0x12, slot, 21, *name.encode("ascii").ljust(21, b"\0")])
-        time.sleep(0.3)
-        self.d.write([2, 0x13, slot, 60, *values])
-        time.sleep(0.3)
-        if self.patch(slot) != (name, list(values)):
-            raise RuntimeError(f"slot {slot} did not read back correctly; the old patch is in {backup}")
-        return {"verified": True, "slot": slot, "name": name, "replaced": old, "old_patch_backup": backup}
+        got_name, got = self._write(slot, name, values)
+        got_id = capture_id(got) if uses else None
+        good = got_name == name and got[:50] == list(values[:50])
+        good = good and ((got_id and want in (None, got_id)) if uses else got == list(values))
+        if not good:
+            undone = self._write(slot, old_name, old) == (old_name, old)
+            why = (f"the amp attached {f'capture {got_id}' if got_id else 'no capture'} instead of {want or 'the live one'}. It only "
+                   "attaches the last capture Architect sent since power-on, so load the capture in Architect, then save"
+                   if uses else "the patch did not read back correctly")
+            raise RuntimeError(f"{why}. " + ("The old patch was put back." if undone else f"The old patch is in {backup}"))
+        out = {"verified": True, "slot": slot, "name": name, "replaced": old_name, "old_patch_backup": backup}
+        if uses:
+            out["capture_id"] = got_id
+        return out
 
-    def save(self, slot, name, replacing, folder=None):
+    def save(self, slot, name, replacing, discard_capture=False, folder=None):
         """Store the live sound, cab settings included."""
         live = self.live()
-        # How NAM captures are stored is unknown. Built-in voices always read 0 0 0 100 100 live and zeros in patches.
-        if live[0] >= len(VOICES) or live[55:] != [0, 0, 0, 100, 100]:
-            raise ValueError("the live sound may use a TONE3000/NAM capture, which this tool cannot save; use Architect or Manual + Shift")
-        return self._store(slot, name, live[:55] + [0] * 5, replacing, folder)
+        if live[0] == CAPTURE:
+            return self._store(slot, name, live[:50] + [0] * 10, replacing, discard_capture, folder, self._live_capture(live))
+        if live[0] >= len(VOICES):
+            raise ValueError(f"unknown voice {live[0]}; not saving")
+        return self._store(slot, name, live[:55] + [0] * 5, replacing, discard_capture, folder)
 
-    def restore(self, path, slot, replacing, folder=None):
+    def copy(self, source, slot, name, replacing, discard_capture=False, folder=None):
+        """Copy a stored patch over another slot."""
+        values = self.patch(source)[1]
+        return self._store(slot, name, values, replacing, discard_capture, folder, capture_id(values))
+
+    def rename(self, slot, name, replacing):
+        """Change only a patch's name. Safe for patches that use a capture."""
+        slot, (old_name, old) = self._check(slot, name, replacing)
+        self.d.write([2, 0x12, slot, 21, *name.encode("ascii").ljust(21, b"\0")])
+        time.sleep(0.3)
+        if self.patch(slot) != (name, old):
+            raise RuntimeError(f"slot {slot} did not read back correctly after renaming")
+        return {"verified": True, "slot": slot, "name": name, "was": old_name}
+
+    def restore(self, path, slot, replacing, discard_capture=False, folder=None):
         """Put one patch from a backup file back in its slot."""
         slot = _num(slot, 1, 99, "slot")
         rows = [p for p in json.loads(pathlib.Path(path).read_text())["patches"] if p["slot"] == slot]
         if not rows:
             raise ValueError(f"slot {slot} is not in that backup")
-        return self._store(slot, rows[0]["name"], list(bytes.fromhex(rows[0]["raw"])), replacing, folder)
+        values = list(bytes.fromhex(rows[0]["raw"]))
+        return self._store(slot, rows[0]["name"], values, replacing, discard_capture, folder, capture_id(values))

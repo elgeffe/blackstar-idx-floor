@@ -52,6 +52,16 @@ class PlatformTest(unittest.TestCase):
         self.assertIn("save_patch", [t["name"] for t in out[1]["result"]["tools"]])
         self.assertNotIn("isError", out[2]["result"])
 
+        def check(schema, where):  # strict clients need every object's properties listed
+            if schema["type"] == "object":
+                self.assertIn("properties", schema, where)
+                for name, child in schema["properties"].items():
+                    self.assertTrue(child.get("properties", True), f"{where}.{name}")
+                    check(child, f"{where}.{name}")
+
+        for tool in out[1]["result"]["tools"]:
+            check(tool["inputSchema"], tool["name"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -66,9 +66,9 @@ with amp.Amp() as a, tempfile.TemporaryDirectory() as tmp:
     assert a.info()["firmware"] == "1.2.2"
     assert len(a.patches()) == 99
     assert a.set({"voice": "Plexi", "treble": 55, "delay": {"ms": 380}})["verified"]
-    saved = a.save(84, "CI TEST", "PATCH 84", tmp)
+    saved = a.save(84, "CI TEST", "PATCH 84", folder=tmp)
     assert a.load(1)["name"] == "PATCH 1" and a.live()[5] == 0
     assert a.load(84)["name"] == "CI TEST" and a.live()[5] == 55
-    a.restore(saved["old_patch_backup"], 84, "CI TEST", tmp)
+    a.restore(saved["old_patch_backup"], 84, "CI TEST", folder=tmp)
     assert a.patch(84) == ("PATCH 84", [0] * 60)
 print("virtual unit: read, set, save, load and restore all passed")

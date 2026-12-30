@@ -1,6 +1,6 @@
 {
   "name": "blackstar-idx-floor",
-  "description": "Blackstar ID:X Floor control for Claude",
+  "description": "Blackstar ID:X Floor control for AI agents",
   "owner": {
     "name": "elgeffe"
   },
@@ -8,7 +8,7 @@
     {
       "name": "blackstar-idx-floor-setup",
       "source": "./",
-      "description": "Control a Blackstar ID:X Floor over USB from Claude, plus a reference skill for the ID:X Floor One and Artist FR Special."
+      "description": "Control a Blackstar ID:X Floor over USB, plus a reference skill for the ID:X Floor One and Artist FR Special."
     }
   ]
 }
